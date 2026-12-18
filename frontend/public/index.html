@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Authorization-Aware RAG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+
+  <main id="sign-in-view" class="sign-in" hidden>
+    <div class="sign-in__card">
+      <span class="wordmark"><span class="wordmark__mark" aria-hidden="true">A</span>Authorization-Aware RAG</span>
+      <h1 class="sign-in__title">Sign in</h1>
+      <p class="sign-in__lead">Answers come only from the documents your roles let you read.</p>
+      <p id="sign-in-error" class="form-error" role="alert" hidden></p>
+      <a id="sign-in-link" href="/auth/login" class="button-primary">Sign in with your organization account</a>
+    </div>
+  </main>
+
+  <div id="app-view" class="app" hidden>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar__head">
+        <span class="wordmark"><span class="wordmark__mark" aria-hidden="true">A</span>Authorization-Aware RAG</span>
+        <button id="sidebar-close" class="icon-button" type="button" aria-label="Close sidebar" aria-controls="sidebar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+        </button>
+      </div>
+      <input id="conversation-search" class="search" type="search" placeholder="Search" aria-label="Search conversations">
+      <button id="new-conversation" class="new-conversation" type="button">New conversation</button>
+      <section class="conversation-group">
+        <button class="conversation-group__head" type="button" aria-expanded="true" aria-controls="conversation-list">This session</button>
+        <ul id="conversation-list" class="conversation-list"></ul>
+      </section>
+    </aside>
+
+    <div class="main">
+      <header class="top-bar">
+        <button id="sidebar-open" class="icon-button" type="button" aria-label="Open sidebar" aria-controls="sidebar" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+        </button>
+        <nav id="view-switch" class="view-switch" aria-label="Views" hidden>
+          <button type="button" data-view="ask" aria-pressed="true">Ask</button>
+          <button type="button" data-view="ingest" aria-pressed="false">Ingest</button>
+          <button type="button" data-view="documents" aria-pressed="false">Documents</button>
+        </nav>
+        <div class="profile">
+          <button id="profile-button" class="avatar" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu">
+            <span id="avatar-initials"></span>
+          </button>
+          <div id="profile-menu" class="profile-menu" role="menu" hidden>
+            <p id="profile-user" class="profile-menu__user mono"></p>
+            <button id="sign-out" class="profile-menu__item" type="button" role="menuitem">Sign out</button>
+          </div>
+        </div>
+      </header>
+
+      <main id="chat" class="chat is-empty">
+        <div class="empty-state">
+          <h1 class="headline">What would you like to know?</h1>
+        </div>
+
+        <ol id="message-stream" class="message-stream" aria-live="polite"></ol>
+
+        <p id="service-notice" class="service-notice" role="status" hidden>
+          The service is not available yet. Questions are paused until it is.
+        </p>
+
+        <form id="composer" class="composer" novalidate>
+          <input id="question" name="question" autocomplete="off" placeholder="Ask about your documents" aria-label="Question" required>
+          <button id="send" class="send" type="submit" aria-label="Send">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="6 11 12 5 18 11"/></svg>
+          </button>
+        </form>
+      </main>
+
+      <p id="disclaimer" class="disclaimer">Answers come only from documents you are authorized to see, and can still be wrong.</p>
+
+      <main id="ingest-view" class="admin" hidden>
+        <header class="admin__head">
+          <h1 id="ingest-title" class="admin__title">Ingest a document</h1>
+          <p class="admin__lead">Choose one or more documents and the values they share. The preview shows which roles, and so which people, will be able to read it once it is ingested. Add a row for each area that may read it and choose its levels; changing it later needs one role that covers every area and level chosen.</p>
+        </header>
+        <div class="admin__grid">
+          <form id="ingest-form" class="panel" novalidate>
+            <label id="file-row" class="tag-row">
+              <span class="tag-row__name">Documents</span>
+              <input id="ingest-file" type="file" accept=".pdf,.docx,.eml,.txt,.md" class="field" multiple>
+              <span class="tag-row__hint">PDF, Word, email, text or Markdown; select several to give them all the same values</span>
+            </label>
+            <p id="retag-name" class="retag-name mono" hidden></p>
+            <div id="tag-fields" class="tag-fields"></div>
+            <div class="panel__actions">
+              <button id="ingest-submit" type="submit" class="button-primary">Ingest</button>
+              <button id="ingest-cancel" type="button" class="button-quiet" hidden>Cancel</button>
+            </div>
+            <div id="ingest-status" class="ingest-status" role="status" aria-live="polite"></div>
+          </form>
+          <section class="panel preview" aria-labelledby="preview-title">
+            <h2 id="preview-title" class="panel__title">Who will be able to read it</h2>
+            <div id="preview-body" class="preview__body">
+              <p class="muted">Choose the document's values to see which roles grant them.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <main id="documents-view" class="admin" hidden>
+        <header class="admin__head">
+          <h1 class="admin__title">Ingested documents</h1>
+          <p class="admin__lead">Every document added on the Ingest screen. Retag one to change who can read it, for example when a restricted document is made available to everyone.</p>
+        </header>
+        <div class="panel">
+          <div class="table-toolbar" role="search">
+            <input id="documents-search" class="field search-field" type="search" placeholder="Search documents" aria-label="Search documents by name or value" autocomplete="off">
+            <div id="documents-filters" class="table-toolbar__filters"></div>
+          </div>
+          <p id="documents-status" class="muted" role="status"></p>
+          <div class="table-wrap">
+            <table class="documents">
+              <thead><tr><th>Document</th><th>Values</th><th>Size</th><th><span class="visually-hidden">Actions</span></th></tr></thead>
+              <tbody id="documents-body"></tbody>
+            </table>
+          </div>
+          <div id="documents-pager" class="pager" hidden>
+            <p id="documents-range" class="muted" aria-live="polite"></p>
+            <div class="pager__buttons">
+              <button id="documents-previous" type="button" class="button-quiet">Previous</button>
+              <button id="documents-next" type="button" class="button-quiet">Next</button>
+            </div>
+          </div>
+        </div>
+        <section class="panel" aria-labelledby="access-title">
+          <h2 id="access-title" class="panel__title">Check access</h2>
+          <p class="muted">Whether a person may read a document right now, and which of their roles decides it.</p>
+          <form id="access-form" class="inline-form" novalidate>
+            <div class="combo"><input id="access-user" class="field" name="user" placeholder="User name" aria-label="User name" required></div>
+            <div class="combo"><input id="access-document" class="field" name="document" placeholder="Document name" aria-label="Document" required></div>
+            <button type="submit" class="button-quiet">Check</button>
+          </form>
+          <div id="access-result" class="access-result" role="status"></div>
+        </section>
+        <section class="panel" aria-labelledby="refresh-title">
+          <h2 id="refresh-title" class="panel__title">Refresh permissions</h2>
+          <p class="muted">Roles are read from Keycloak and kept for the scope token lifetime. After a role or group changes there, refresh to make the change take effect now.</p>
+          <form id="refresh-form" class="inline-form" novalidate>
+            <div class="combo"><input id="refresh-user" class="field" name="user" placeholder="User name, or empty for everyone" aria-label="User name to refresh"></div>
+            <button type="submit" class="button-quiet">Refresh</button>
+          </form>
+          <p id="refresh-status" class="muted" role="status"></p>
+        </section>
+        <section id="reset-panel" class="panel" aria-labelledby="reset-title" hidden>
+          <h2 id="reset-title" class="panel__title">Reset the system</h2>
+          <p class="muted">Removes every ingested document, all of its passages and the list of their values, so you can ingest and tag them again from the start. It works even when stored documents carry outdated values. Roles and users are not changed, and each reset is recorded in the decision log.</p>
+          <div class="panel__actions">
+            <button id="reset-button" type="button" class="button-quiet danger">Reset system</button>
+          </div>
+          <p id="reset-status" class="muted" role="status"></p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <template id="question-template">
+    <li class="message message--question"><p class="message__text"></p></li>
+  </template>
+
+  <template id="answer-template">
+    <li class="message message--answer">
+      <p class="message__text"></p>
+      <details class="sources" hidden>
+        <summary>Sources</summary>
+        <ul class="sources__list"></ul>
+      </details>
+    </li>
+  </template>
+
+  <template id="source-template">
+    <li class="source"><span class="source__document mono"></span></li>
+  </template>
+
+  <template id="error-template">
+    <li class="message message--error" role="alert"><p class="message__text"></p></li>
+  </template>
+
+  <template id="conversation-template">
+    <li><button class="conversation-item" type="button"></button></li>
+  </template>
+
+  <dialog id="confirm-dialog" class="dialog" aria-labelledby="confirm-title" aria-describedby="confirm-body">
+    <form method="dialog" class="dialog__form">
+      <span class="dialog__icon" aria-hidden="true"></span>
+      <h2 id="confirm-title" class="dialog__title"></h2>
+      <p id="confirm-body" class="dialog__body"></p>
+      <div class="dialog__actions">
+        <button type="submit" value="cancel" class="button-quiet">Cancel</button>
+        <button type="submit" value="confirm" class="button-danger"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="session-dialog" class="dialog dialog--session" aria-labelledby="session-title" aria-describedby="session-body">
+    <div class="dialog__form">
+      <span class="dialog__icon dialog__icon--session" aria-hidden="true"></span>
+      <h2 id="session-title" class="dialog__title">Your session has ended</h2>
+      <p id="session-body" class="dialog__body">Sign in again to keep asking questions and managing documents. Conversations on this page are not kept.</p>
+      <div class="dialog__actions">
+        <a id="session-sign-in" href="/auth/login" class="button-primary">Sign in again</a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

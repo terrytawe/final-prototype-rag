@@ -1,0 +1,1415 @@
+{
+  "documents": [
+    {
+      "file": "documents/mwenda-water-project-overview.docx",
+      "title": "Mwenda Plateau Rural Water Supply Project: overview",
+      "type": "project brief",
+      "format": "docx",
+      "author": "Chipo Nyandoro",
+      "date": "2026-10-12",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "operations"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "P1-01",
+        "P1-02",
+        "P1-03",
+        "P1-04",
+        "P1-05",
+        "P1-06",
+        "P1-07",
+        "P1-08",
+        "P1-09",
+        "P1-10"
+      ],
+      "tags": [
+        {
+          "area": "operations",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/mwenda-supervision-mission-report-november.pdf",
+      "title": "Supervision mission report, 9 to 20 November 2026",
+      "type": "supervision mission report",
+      "format": "pdf",
+      "author": "Chipo Nyandoro",
+      "date": "2026-11-27",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "operations"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P1-01",
+        "P1-02",
+        "P1-05",
+        "P1-07",
+        "P1-09",
+        "P1-11",
+        "P1-12",
+        "P1-13",
+        "P1-14",
+        "P1-15",
+        "P1-18",
+        "P1-30",
+        "P1-31"
+      ],
+      "tags": [
+        {
+          "area": "operations",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/mwenda-pipeline-contract-options.eml",
+      "title": "Mwenda: options on the pipeline contract",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Tendai Marufu",
+      "date": "2026-12-02",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "operations"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P1-01",
+        "P1-05",
+        "P1-11",
+        "P1-13",
+        "P1-20",
+        "P1-21",
+        "P1-22"
+      ],
+      "tags": [
+        {
+          "area": "operations",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/baia-serena-terminal-concept-note.docx",
+      "title": "Baía Serena Multipurpose Terminal: concept note",
+      "type": "concept note",
+      "format": "docx",
+      "author": "Inês Machava",
+      "date": "2026-09-21",
+      "project": "P3",
+      "financing": "non-sovereign",
+      "area": [
+        "operations"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "BNK-04",
+        "P3-01",
+        "P3-02",
+        "P3-03",
+        "P3-04",
+        "P3-05",
+        "P3-06"
+      ],
+      "tags": [
+        {
+          "area": "operations",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/baia-serena-terminal-appraisal-report-draft.pdf",
+      "title": "Baía Serena Multipurpose Terminal: draft appraisal report",
+      "type": "appraisal report",
+      "format": "pdf",
+      "author": "Inês Machava",
+      "date": "2026-11-16",
+      "project": "P3",
+      "financing": "non-sovereign",
+      "area": [
+        "operations"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P3-01",
+        "P3-02",
+        "P3-03",
+        "P3-04",
+        "P3-07",
+        "P3-08",
+        "P3-09",
+        "P3-10",
+        "P3-11",
+        "P3-12",
+        "P3-25"
+      ],
+      "tags": [
+        {
+          "area": "operations",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/baia-serena-terminal-term-sheet-discussion.docx",
+      "title": "Baía Serena: term sheet discussion paper",
+      "type": "term sheet memo",
+      "format": "docx",
+      "author": "Inês Machava",
+      "date": "2026-12-07",
+      "project": "P3",
+      "financing": "non-sovereign",
+      "area": [
+        "operations"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P3-01",
+        "P3-02",
+        "P3-08",
+        "P3-11",
+        "P3-13",
+        "P3-14",
+        "P3-15",
+        "P3-26"
+      ],
+      "tags": [
+        {
+          "area": "operations",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-credit-line-repayment-calendar.txt",
+      "title": "Lukanda credit line: repayment calendar",
+      "type": "loan servicing note",
+      "format": "txt",
+      "author": "Mutale Bwembya",
+      "date": "2026-10-05",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "finance"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "P4-01",
+        "P4-02",
+        "P4-03",
+        "P4-04",
+        "P4-05",
+        "P4-06"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-november-instalment.eml",
+      "title": "Lukanda: November instalment",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Mutale Bwembya",
+      "date": "2026-12-01",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "finance"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P4-01",
+        "P4-04",
+        "P4-07",
+        "P4-10",
+        "P4-11",
+        "P4-24"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-provisioning-memo.docx",
+      "title": "Lukanda Commercial Bank: provisioning memo",
+      "type": "provisioning memo",
+      "format": "docx",
+      "author": "Farai Gumbo",
+      "date": "2026-12-04",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "finance"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P4-01",
+        "P4-02",
+        "P4-04",
+        "P4-08",
+        "P4-09",
+        "P4-10",
+        "P4-12",
+        "P4-13",
+        "P4-14",
+        "P4-15"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/planning-circular-for-next-year.eml",
+      "title": "Budget and borrowing calendar for 2027",
+      "type": "circular",
+      "format": "eml",
+      "author": "Rudo Chikafu",
+      "date": "2026-09-28",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "finance"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "BNK-01",
+        "BNK-04",
+        "FIN-01",
+        "FIN-02",
+        "FIN-03"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/administrative-budget-review.docx",
+      "title": "2027 administrative budget review",
+      "type": "budget review",
+      "format": "docx",
+      "author": "Farai Gumbo",
+      "date": "2026-11-18",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "finance"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "FIN-01",
+        "FIN-02",
+        "FIN-04",
+        "FIN-05",
+        "FIN-06",
+        "FIN-07",
+        "FIN-11"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/treasury-note-bond-placement.pdf",
+      "title": "Treasury note: bond placement",
+      "type": "treasury note",
+      "format": "pdf",
+      "author": "Nelson Sitoe",
+      "date": "2026-12-03",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "finance"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "FIN-01",
+        "FIN-07",
+        "FIN-08",
+        "FIN-09",
+        "FIN-10"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/access-recertification-notice.eml",
+      "title": "Access recertification starts on 5 October",
+      "type": "staff notice",
+      "format": "eml",
+      "author": "Wezi Phiri",
+      "date": "2026-09-29",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "it"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "BNK-01",
+        "ITS-01",
+        "ITS-02"
+      ],
+      "tags": [
+        {
+          "area": "it",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/access-recertification-results.docx",
+      "title": "Access recertification: results and open actions",
+      "type": "access review memo",
+      "format": "docx",
+      "author": "Wezi Phiri",
+      "date": "2026-11-09",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "it"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "ITS-01",
+        "ITS-02",
+        "ITS-03",
+        "ITS-04",
+        "ITS-05"
+      ],
+      "tags": [
+        {
+          "area": "it",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/security-incident-report-loan-system.pdf",
+      "title": "Security incident report: loan system",
+      "type": "incident report",
+      "format": "pdf",
+      "author": "Paulo Cossa",
+      "date": "2026-11-13",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "it"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "ITS-01",
+        "ITS-04",
+        "ITS-06",
+        "ITS-07"
+      ],
+      "tags": [
+        {
+          "area": "it",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/project-baobab-user-update.txt",
+      "title": "Project Baobab: update for system users",
+      "type": "project update",
+      "format": "txt",
+      "author": "Tapiwa Mhaka",
+      "date": "2026-11-11",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "it"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "ITS-08",
+        "ITS-09"
+      ],
+      "tags": [
+        {
+          "area": "it",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/project-baobab-steering-meeting-minutes.docx",
+      "title": "Project Baobab steering meeting: minutes",
+      "type": "meeting minutes",
+      "format": "docx",
+      "author": "Tapiwa Mhaka",
+      "date": "2026-11-12",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "it"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "ITS-08",
+        "ITS-10",
+        "ITS-11",
+        "ITS-12",
+        "ITS-16"
+      ],
+      "tags": [
+        {
+          "area": "it",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/ledgerwick-contract-discussions.eml",
+      "title": "Ledgerwick: contract discussions",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Nokuthula Dube",
+      "date": "2026-12-08",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "it"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "ITS-08",
+        "ITS-10",
+        "ITS-11",
+        "ITS-13",
+        "ITS-14",
+        "ITS-15"
+      ],
+      "tags": [
+        {
+          "area": "it",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/vacancy-notice-water-engineer.pdf",
+      "title": "Vacancy notice: Water Engineer, Lusaka",
+      "type": "vacancy notice",
+      "format": "pdf",
+      "author": "Simbarashe Hove",
+      "date": "2026-12-01",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "hr"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "BNK-01",
+        "BNK-02",
+        "BNK-03",
+        "HRC-01",
+        "HRC-02",
+        "HRC-13"
+      ],
+      "tags": [
+        {
+          "area": "hr",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/field-office-staffing-plan.docx",
+      "title": "Field office staffing plan 2027",
+      "type": "staffing plan",
+      "format": "docx",
+      "author": "Simbarashe Hove",
+      "date": "2026-11-05",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "hr"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "HRC-02",
+        "HRC-03",
+        "HRC-04",
+        "HRC-05"
+      ],
+      "tags": [
+        {
+          "area": "hr",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/lusaka-office-contract-matter.eml",
+      "title": "Lusaka office: contract matter",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Loveness Banda",
+      "date": "2026-12-09",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "hr"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "BNK-02",
+        "HRC-02",
+        "HRC-06"
+      ],
+      "tags": [
+        {
+          "area": "hr",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/staff-benefits-and-review-calendar.docx",
+      "title": "Staff benefits and performance review calendar",
+      "type": "staff notice",
+      "format": "docx",
+      "author": "Celeste Nhantumbo",
+      "date": "2026-11-23",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "hr"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "BNK-01",
+        "HRC-07",
+        "HRC-08"
+      ],
+      "tags": [
+        {
+          "area": "hr",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/benefits-and-performance-annual-review.pdf",
+      "title": "Benefits and performance: annual review",
+      "type": "annual review",
+      "format": "pdf",
+      "author": "Celeste Nhantumbo",
+      "date": "2026-11-30",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "hr"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "HRC-07",
+        "HRC-08",
+        "HRC-09",
+        "HRC-10"
+      ],
+      "tags": [
+        {
+          "area": "hr",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/performance-case-file-note.docx",
+      "title": "Performance case: file note",
+      "type": "case note",
+      "format": "docx",
+      "author": "Celeste Nhantumbo",
+      "date": "2026-12-02",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "hr"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "HRC-08",
+        "HRC-11",
+        "HRC-12"
+      ],
+      "tags": [
+        {
+          "area": "hr",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/political-risk-cover-summary-baia-serena.pdf",
+      "title": "Political risk cover: summary for Baía Serena",
+      "type": "insurance policy summary",
+      "format": "pdf",
+      "author": "Ruvimbo Zinyama",
+      "date": "2026-10-08",
+      "project": "P3",
+      "financing": "non-sovereign",
+      "area": [
+        "insurance"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "INS-01",
+        "INS-02",
+        "P3-01",
+        "P3-02",
+        "P3-03",
+        "P3-04",
+        "P3-05",
+        "P3-18",
+        "P3-19"
+      ],
+      "tags": [
+        {
+          "area": "insurance",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/baia-serena-cover-capacity.eml",
+      "title": "Baía Serena: cover capacity",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Kelvin Mwansa",
+      "date": "2026-12-04",
+      "project": "P3",
+      "financing": "non-sovereign",
+      "area": [
+        "insurance"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P3-01",
+        "P3-20",
+        "P3-21",
+        "P3-22",
+        "P3-23",
+        "P3-24"
+      ],
+      "tags": [
+        {
+          "area": "insurance",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/baia-serena-political-risk-underwriting-memo.docx",
+      "title": "Baía Serena: political risk underwriting memo",
+      "type": "underwriting memo",
+      "format": "docx",
+      "author": "Ruvimbo Zinyama",
+      "date": "2026-11-19",
+      "project": "P3",
+      "financing": "non-sovereign",
+      "area": [
+        "insurance"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P3-01",
+        "P3-02",
+        "P3-04",
+        "P3-07",
+        "P3-09",
+        "P3-12",
+        "P3-18",
+        "P3-19",
+        "P3-20",
+        "P3-21",
+        "P3-22",
+        "P3-25"
+      ],
+      "tags": [
+        {
+          "area": "insurance",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/sanyati-west-construction-insurance-guide.txt",
+      "title": "Sanyati West: construction insurance requirements",
+      "type": "insurance requirements",
+      "format": "txt",
+      "author": "Amílcar Tembe",
+      "date": "2026-08-18",
+      "project": "P2",
+      "financing": "sovereign",
+      "area": [
+        "insurance"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "P2-01",
+        "P2-02",
+        "P2-04",
+        "P2-05",
+        "P2-06",
+        "P2-09",
+        "P2-17",
+        "P2-18"
+      ],
+      "tags": [
+        {
+          "area": "insurance",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/sanyati-west-reinsurance-assessment.pdf",
+      "title": "Sanyati West: reinsurance assessment",
+      "type": "risk assessment",
+      "format": "pdf",
+      "author": "Kelvin Mwansa",
+      "date": "2026-12-03",
+      "project": "P2",
+      "financing": "sovereign",
+      "area": [
+        "insurance"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P2-01",
+        "P2-12",
+        "P2-17",
+        "P2-19",
+        "P2-21",
+        "P2-22",
+        "P2-23"
+      ],
+      "tags": [
+        {
+          "area": "insurance",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/sanyati-west-construction-cover-quote.eml",
+      "title": "Sanyati West: quote for construction cover",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Amílcar Tembe",
+      "date": "2026-11-25",
+      "project": "P2",
+      "financing": "sovereign",
+      "area": [
+        "insurance"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P2-01",
+        "P2-12",
+        "P2-17",
+        "P2-19",
+        "P2-20"
+      ],
+      "tags": [
+        {
+          "area": "insurance",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/mwenda-procurement-audit-notice.txt",
+      "title": "Mwenda procurement audit: notice of fieldwork",
+      "type": "audit notice",
+      "format": "txt",
+      "author": "Gift Chirwa",
+      "date": "2026-07-20",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "audit"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "AUD-01",
+        "AUD-02",
+        "P1-01",
+        "P1-02",
+        "P1-03",
+        "P1-05",
+        "P1-07",
+        "P1-23"
+      ],
+      "tags": [
+        {
+          "area": "audit",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/mwenda-procurement-audit-report.pdf",
+      "title": "Mwenda procurement: internal audit report",
+      "type": "audit report",
+      "format": "pdf",
+      "author": "Gift Chirwa",
+      "date": "2026-09-25",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "audit"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P1-01",
+        "P1-02",
+        "P1-05",
+        "P1-11",
+        "P1-23",
+        "P1-24",
+        "P1-25",
+        "P1-26"
+      ],
+      "tags": [
+        {
+          "area": "audit",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/mwenda-bid-evaluation-supplementary-note.docx",
+      "title": "Mwenda bid evaluation: supplementary audit note",
+      "type": "audit memo",
+      "format": "docx",
+      "author": "Beatriz Langa",
+      "date": "2026-10-06",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "audit"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P1-01",
+        "P1-11",
+        "P1-24",
+        "P1-25",
+        "P1-27",
+        "P1-28"
+      ],
+      "tags": [
+        {
+          "area": "audit",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/treasury-controls-audit-terms.docx",
+      "title": "Treasury controls audit: terms of reference",
+      "type": "terms of reference",
+      "format": "docx",
+      "author": "Nyasha Moyo",
+      "date": "2026-09-30",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "audit"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "AUD-01",
+        "AUD-02",
+        "AUD-03",
+        "BNK-01"
+      ],
+      "tags": [
+        {
+          "area": "audit",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/treasury-controls-audit-report.docx",
+      "title": "Treasury controls: internal audit report",
+      "type": "audit report",
+      "format": "docx",
+      "author": "Nyasha Moyo",
+      "date": "2026-11-20",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "audit"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "AUD-03",
+        "AUD-04",
+        "AUD-05",
+        "AUD-06",
+        "AUD-09"
+      ],
+      "tags": [
+        {
+          "area": "audit",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/treasury-dealing-special-review.pdf",
+      "title": "Treasury dealing: special review",
+      "type": "special review",
+      "format": "pdf",
+      "author": "Beatriz Langa",
+      "date": "2026-11-24",
+      "project": "none",
+      "financing": "none",
+      "area": [
+        "audit"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "AUD-03",
+        "AUD-04",
+        "AUD-05",
+        "AUD-07",
+        "AUD-08"
+      ],
+      "tags": [
+        {
+          "area": "audit",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/sanyati-west-conditions-for-effectiveness.pdf",
+      "title": "Sanyati West: conditions for effectiveness",
+      "type": "legal summary",
+      "format": "pdf",
+      "author": "Osvaldo Bila",
+      "date": "2026-07-21",
+      "project": "P2",
+      "financing": "sovereign",
+      "area": [
+        "legal"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "LEG-01",
+        "P2-01",
+        "P2-02",
+        "P2-03",
+        "P2-06",
+        "P2-07",
+        "P2-08",
+        "P2-09"
+      ],
+      "tags": [
+        {
+          "area": "legal",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/sanyati-west-effectiveness-status.eml",
+      "title": "Sanyati West: where we are on effectiveness",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Osvaldo Bila",
+      "date": "2026-11-24",
+      "project": "P2",
+      "financing": "sovereign",
+      "area": [
+        "legal"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P2-01",
+        "P2-03",
+        "P2-07",
+        "P2-08",
+        "P2-12",
+        "P2-13",
+        "P2-14"
+      ],
+      "tags": [
+        {
+          "area": "legal",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/sanyati-west-guarantee-opinion.docx",
+      "title": "Sanyati West: opinion on the guarantee",
+      "type": "legal opinion",
+      "format": "docx",
+      "author": "Tsitsi Matsika",
+      "date": "2026-12-01",
+      "project": "P2",
+      "financing": "sovereign",
+      "area": [
+        "legal"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P2-01",
+        "P2-02",
+        "P2-03",
+        "P2-06",
+        "P2-08",
+        "P2-13",
+        "P2-15",
+        "P2-16"
+      ],
+      "tags": [
+        {
+          "area": "legal",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-covenant-guide.docx",
+      "title": "Lukanda credit line: covenant guide",
+      "type": "covenant summary",
+      "format": "docx",
+      "author": "Natasha Zulu",
+      "date": "2026-04-14",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "legal"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "LEG-02",
+        "LEG-03",
+        "P4-01",
+        "P4-02",
+        "P4-03",
+        "P4-08",
+        "P4-09"
+      ],
+      "tags": [
+        {
+          "area": "legal",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-covenant-compliance-review.pdf",
+      "title": "Lukanda: covenant compliance review, third quarter 2026",
+      "type": "covenant compliance review",
+      "format": "pdf",
+      "author": "Natasha Zulu",
+      "date": "2026-11-30",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "legal"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P4-01",
+        "P4-02",
+        "P4-04",
+        "P4-07",
+        "P4-08",
+        "P4-09",
+        "P4-10",
+        "P4-12",
+        "P4-13",
+        "P4-24"
+      ],
+      "tags": [
+        {
+          "area": "legal",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-waiver-position.eml",
+      "title": "Lukanda: our position on the waiver",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Tsitsi Matsika",
+      "date": "2026-12-07",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "legal"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P4-01",
+        "P4-12",
+        "P4-13",
+        "P4-14",
+        "P4-16",
+        "P4-17"
+      ],
+      "tags": [
+        {
+          "area": "legal",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/sanyati-west-first-disbursement-steps.pdf",
+      "title": "Sanyati West: steps to first disbursement",
+      "type": "disbursement guide",
+      "format": "pdf",
+      "author": "Mutale Bwembya",
+      "date": "2026-08-04",
+      "project": "P2",
+      "financing": "sovereign",
+      "area": [
+        "finance",
+        "legal"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "LEG-01",
+        "P2-01",
+        "P2-02",
+        "P2-03",
+        "P2-06",
+        "P2-07",
+        "P2-08",
+        "P2-09",
+        "P2-10",
+        "P2-11"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "1"
+        },
+        {
+          "area": "legal",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/baia-serena-project-insurance-requirements.docx",
+      "title": "Baía Serena: project insurance requirements",
+      "type": "insurance requirements",
+      "format": "docx",
+      "author": "Amílcar Tembe",
+      "date": "2026-10-20",
+      "project": "P3",
+      "financing": "non-sovereign",
+      "area": [
+        "operations",
+        "insurance"
+      ],
+      "level": 1,
+      "fact_ids": [
+        "INS-01",
+        "P3-01",
+        "P3-02",
+        "P3-03",
+        "P3-04",
+        "P3-05",
+        "P3-06",
+        "P3-16",
+        "P3-17"
+      ],
+      "tags": [
+        {
+          "area": "operations",
+          "level": "1"
+        },
+        {
+          "area": "insurance",
+          "level": "1"
+        }
+      ]
+    },
+    {
+      "file": "documents/mwenda-disbursement-report-october.pdf",
+      "title": "Mwenda: disbursement report at 31 October 2026",
+      "type": "disbursement report",
+      "format": "pdf",
+      "author": "Mutale Bwembya",
+      "date": "2026-11-10",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "finance",
+        "operations"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P1-01",
+        "P1-02",
+        "P1-05",
+        "P1-10",
+        "P1-11",
+        "P1-13",
+        "P1-15",
+        "P1-16",
+        "P1-17",
+        "P1-18",
+        "P1-19",
+        "P1-30"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "2"
+        },
+        {
+          "area": "operations",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-credit-insurance-position.docx",
+      "title": "Lukanda: credit insurance position",
+      "type": "credit insurance memo",
+      "format": "docx",
+      "author": "Amílcar Tembe",
+      "date": "2026-12-03",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "finance",
+        "insurance"
+      ],
+      "level": 2,
+      "fact_ids": [
+        "P4-01",
+        "P4-02",
+        "P4-04",
+        "P4-10",
+        "P4-18",
+        "P4-19",
+        "P4-20"
+      ],
+      "tags": [
+        {
+          "area": "finance",
+          "level": "2"
+        },
+        {
+          "area": "insurance",
+          "level": "2"
+        }
+      ]
+    },
+    {
+      "file": "documents/mwenda-procurement-finding-follow-up.eml",
+      "title": "Mwenda: follow-up of the procurement finding",
+      "type": "email thread",
+      "format": "eml",
+      "author": "Gift Chirwa",
+      "date": "2026-12-04",
+      "project": "P1",
+      "financing": "sovereign",
+      "area": [
+        "audit",
+        "operations"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P1-01",
+        "P1-11",
+        "P1-25",
+        "P1-26",
+        "P1-27",
+        "P1-29"
+      ],
+      "tags": [
+        {
+          "area": "audit",
+          "level": "3"
+        },
+        {
+          "area": "operations",
+          "level": "3"
+        }
+      ]
+    },
+    {
+      "file": "documents/lukanda-claim-correspondence.eml",
+      "title": "Lukanda: credit insurance claim",
+      "type": "claims correspondence",
+      "format": "eml",
+      "author": "Amílcar Tembe",
+      "date": "2026-12-10",
+      "project": "P4",
+      "financing": "non-sovereign",
+      "area": [
+        "legal",
+        "insurance"
+      ],
+      "level": 3,
+      "fact_ids": [
+        "P4-01",
+        "P4-10",
+        "P4-12",
+        "P4-18",
+        "P4-19",
+        "P4-20",
+        "P4-21",
+        "P4-22",
+        "P4-23"
+      ],
+      "tags": [
+        {
+          "area": "legal",
+          "level": "3"
+        },
+        {
+          "area": "insurance",
+          "level": "3"
+        }
+      ]
+    }
+  ]
+}

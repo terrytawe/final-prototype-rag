@@ -1,0 +1,39 @@
+Project Baobab: update for system users
+Tapiwa Mhaka, Core Systems Manager
+11 November 2026
+
+WHAT IS CHANGING
+Project Baobab replaces the core loan system, the program we use to record loans, send payment notices and post receipts. The present system is old, slow at month end, and difficult to connect to anything else. The new one is supplied by Ledgerwick Systems and has been set up for the way MCDB works.
+
+If you use the loan system every day, this affects you. If you only read reports from it, you will see a new layout and not much else.
+
+WHEN
+Go-live is planned for the second half of 2027. User training starts in May 2027. We will give you an exact date well ahead, and we will not switch at a month end, at a quarter end or in the week of a Board meeting.
+
+WHAT WILL BE BETTER
+- One record for each borrower, instead of one for each loan. You will no longer have to change an address in five places.
+- Payment notices are produced from the loan record, so they need less checking by hand.
+- Searches work on part of a name. You will not need to remember whether a borrower was entered with "Limited" or "Ltd".
+- Reports can be opened without asking IT to run them.
+
+WHAT WILL FEEL WORSE AT FIRST
+Some things will take longer until you are used to them. The new system asks for a reason whenever a payment date is changed, and it does not let you skip the question. Short cuts that people have learned over the years will not work. We know this is annoying. It is also the only way to see afterwards who changed what.
+
+WHAT WE NEED FROM YOU
+1. Clean your data. If you own loan records, please look for duplicate contacts and out-of-date addresses now. Whatever is wrong in the old system will be wrong in the new one.
+2. Tell us about your spreadsheets. Many teams keep a private file to do something the old system cannot. We would like to see it, not to take it away, but to find out whether the new system can do the same.
+3. Name a contact. Each team should choose one person who will try things out early and help the others.
+
+TRAINING
+Training will be in small groups, in person in Harare and by video for the field offices. Each session lasts half a day and uses copies of real tasks. There will be a practice version that you can use as often as you like. Nothing you do there will reach a borrower.
+
+People who work in Loan Administration will have extra sessions on payments and receipts. If you will be on leave during the training period, tell us early and we will find you another group.
+
+QUESTIONS PEOPLE HAVE ASKED
+Will I lose my old records? No. All active loans and their history will be moved across. Loans closed long ago will be kept in a read-only copy.
+
+Will my sign-in change? You will use the same name and password as for email.
+
+Can I still use the old system after the switch? You will be able to look things up in it for a while, but not change anything.
+
+Who do I ask? Write to the project mailbox or stop me in the corridor. I prefer the mailbox, because I forget what people tell me in corridors.

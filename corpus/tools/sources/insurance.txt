@@ -1,0 +1,230 @@
+=== 25
+## What this summary is for
+Colleagues often ask what political risk cover does and what it does not do. This summary explains it, using the Baía Serena Multipurpose Terminal as the example, because we have just received an application for that project.
+
+## The project in brief
+The terminal would be built in Nampula Province, Mozambique, at a total cost of USD 124.0 million. MCDB is considering a senior loan of USD 35.0 million. The borrower would be a project company owned by Ondalta Logistics Holdings (62%) and Litoral Norte Participações (38%). It is privately financed, with no sovereign guarantee. The Credit Committee cleared the concept on 15 September 2026 and the project is now in appraisal.
+
+The application for political risk cover was received on 2 October 2026. Receiving an application is not a decision. We check it, assess the risk and then make a proposal.
+
+## What can be covered
+| Risk | What it means |
+| Expropriation | The state takes the asset, or removes the rights that give it value, without fair payment |
+| Currency inconvertibility | Income in local currency cannot be changed into dollars or sent abroad |
+| Political violence | War, unrest or sabotage damages the asset or stops it from working |
+| Breach of contract | A public body fails to honour a contract and does not pay an award against it |
+
+Cover is available for up to 90% of a loan. The lender always keeps some of the risk, so that it has a reason to choose and supervise its projects with care.
+
+## What is not covered
+- Ordinary business failure. If cargo does not come, that is a commercial risk.
+- A fall in the value of a currency. Cover helps when money cannot be changed, not when it changes at a poor rate.
+- Laws that apply fairly to everyone, such as a general rise in tax.
+- Loss caused by the borrower's own breach of its licence or of environmental rules.
+
+The second point causes more misunderstanding than all the others together.
+
+## How a claim would work
+Cover does not pay on the day something goes wrong. There is a waiting period, during which the lender, the borrower and the authorities try to solve the problem. Most cases end there. If the problem remains, the lender submits a claim with evidence, and Insurance checks that the event is one of the four risks above. Keeping good records from the first day makes a large difference.
+
+## How we assess an application
+1. We confirm who is asking, for which loan and for how long.
+2. We look at each of the four risks separately. A project can be strong on one and weak on another.
+3. We read the concession and any other contract with a public body.
+4. We check that environmental and social standards are being followed.
+5. We prepare a proposal on amount, price and conditions.
+
+The Credit Committee approves every political risk policy above USD 10 million.
+
+## What we ask of project teams
+Please send requests for cover to Insurance before appraisal ends. A late request usually means that a Board date has to move or that the loan goes forward without cover. For this project, the team came to us early, and we are grateful.
+
+Questions about the application should come to me. Please do not tell the sponsors that cover has been agreed, or what it might cost, until we have made a proposal in writing.
+=== 26
+To: Ruvimbo Zinyama
+Subject: RE: Baía Serena: cover capacity
+Time: 15:05
+Reply: 2026-12-04T11:40:00
+
+Ruvimbo,
+
+You are right, and I should have checked before we sent an indication.
+
+Our limit for Mozambique leaves room for USD 24.8 million. The request is USD 31.5 million, so we are USD 6.7 million short. A quota share in which Calder Wyke takes half does not solve it, because the limit counts the full policy amount and not what we keep.
+
+Three ways out: the sponsors accept less cover, we ask the Board to raise the limit, or Calder Wyke insures part directly. I prefer the third.
+
+On price, we offered 1.15% a year. If the cover is smaller they will want a better rate. Do not go below 0.95%. Under that we are paid less than the risk costs us.
+
+Please say nothing yet to Inês Machava's team. They will tell the sponsors, and the sponsors will tell the other lenders that cover is in doubt.
+
+Kelvin
+
+On 4 December 2026, Ruvimbo Zinyama wrote:
+> Kelvin,
+>
+> Before the Baía Serena paper goes to committee, can you confirm that we have room under the country limit? My sheet suggests that we do not, but it may be out of date. I would like to be wrong.
+>
+> Ruvimbo
+=== 27
+## Request
+The sponsors of the Baía Serena Multipurpose Terminal have applied for political risk cover on the proposed MCDB loan. This memo describes the request, gives an indicative price and sets out what must be settled before a proposal goes to the Credit Committee.
+
+| Item | Detail |
+| Application received | 2 October 2026 |
+| Loan to be covered | USD 35.0 million |
+| Cover requested | USD 31.5 million, 90% of the loan |
+| Period | 10 years |
+| Indicative premium | 1.15% a year |
+| First-year premium | USD 362,250 |
+| Reinsurance | Half of the risk, Calder Wyke Underwriting |
+
+## The transaction
+The project company, Terminal Baía Serena, S.A., is owned by Ondalta Logistics Holdings (62%) and Litoral Norte Participações (38%). Duarte Salvaterra of Ondalta signed the application. Total cost is USD 124.0 million, funded by debt of USD 86.8 million and equity of USD 37.2 million. Nordhavn Infrastructure Debt Fund and Banco Miradouro would lend alongside MCDB. Operations proposes an internal rating of BB-.
+
+## Assessment by risk
+Expropriation: moderate. The concession gives the project company clear rights, and compensation on termination is defined. The definition is better for lenders than in most concessions I have read.
+
+Currency inconvertibility: moderate. Port charges will be set in dollars but some will be paid in meticais. The company needs to change a part of its income every month. Shortages of foreign currency in the local market do happen, and this is the risk I would expect to be tested first.
+
+Political violence: needs more work. The site itself is calm. The road and railway that bring the cargo cover a long distance, and the application says little about them. I have asked for a security assessment of the whole route and not only of the port.
+
+Breach of contract: acceptable, subject to legal advice. The port authority is the public body concerned. We need to be sure that an arbitration award against it could be enforced.
+
+## Price
+I propose an indicative premium of 1.15% a year, which gives USD 362,250 in the first year on USD 31.5 million. The premium falls as the loan is repaid. It reflects a long cover period, a new asset and four risks taken together. If the sponsors drop one risk, the price can be looked at again.
+
+## Reinsurance
+Calder Wyke Underwriting has indicated that it would take half of the risk as a quota share, on the same terms as ours. Its interest is not yet a commitment. It wants to see the same security assessment that I have asked for.
+
+## Points still open
+- Security assessment for the road and railway
+- Legal view on enforcing an award against the port authority
+- Confirmation that the cover period matches the loan, which is longer than the period requested
+- Written terms from the reinsurer
+
+The third point is easy to miss. The loan is expected to last beyond the 10 years requested, so the final years would not be covered. The sponsors may have done this on purpose to lower the cost. Operations should know about it and decide whether it is acceptable.
+
+## Timetable
+The project team visits the site from 18 to 22 January 2027 and I will join them. The Board date for the loan is 30 March 2027. To keep to that, our proposal must be with the Credit Committee by the end of February.
+
+## Recommendation
+Continue with the application on the indicative terms above. I do not recommend giving the sponsors a firm offer until the security assessment has arrived.
+=== 28
+## Who this is for
+The Sanyati West Project Unit, whose manager is Rutendo Masvaure, and colleagues at MCDB who will check the insurance papers. It explains what insurance the construction contractor must have and when we need to see it.
+
+## The project
+Sanyati West Transmission Line Project, Zimbabwe
+Borrower: Musasa Grid Company
+MCDB loan: USD 68.0 million
+Total cost: USD 85.0 million, of which the company pays USD 17.0 million
+Works: 164 km of 330 kV line and two substations
+Board approval: 24 March 2026
+Agreements signed: 9 July 2026
+
+## What cover is required
+1. Contractor's all risks insurance for the full contract value. It covers damage to the works, materials and equipment on site, from the first delivery until the works are handed over.
+
+2. Third-party liability insurance of USD 5 million per occurrence. It covers injury to other people and damage to their property. A line of this length crosses farms, roads and footpaths, so this is not a formality.
+
+The contractor must also have the insurance for its own workers and vehicles that the law requires. We do not set the amount for those, but we ask for proof that they exist.
+
+## When we need it
+Evidence of cover is due 30 days before works start. Works may not begin on any section until MCDB has confirmed in writing that the papers are in order. Please do not treat the 30 days as a target to be negotiated. It gives us time to ask for corrections, and in our experience there are always corrections.
+
+## What to send
+- The full policy, not only the certificate
+- Proof that the first premium has been paid
+- The name of the insurer and of any broker
+- A list of exclusions, with a short explanation of each
+
+A certificate of one page tells us that a policy exists. It does not tell us what it leaves out, and what it leaves out is usually the interesting part.
+
+## What we check
+- The names. The borrower, the contractor and its subcontractors must all be insured.
+- The amount. It must match the contract value, including any later increase.
+- The dates. Cover must last until handover and through the period in which the contractor repairs defects.
+- The place. Storage yards and transport between them must be included, not only the route of the line.
+- The deductible, the part of each loss that the contractor pays. If it is too high for the contractor to afford, the cover is of little use.
+
+## If something changes
+Tell us within a week if the contract value rises, if the works take longer than planned, or if the insurer gives notice that it will end the cover. Works must stop if cover lapses. That is a hard rule, and it protects the project unit as much as it protects the bank.
+
+## If there is a loss
+Make the site safe, take photographs and inform the insurer on the same day. Then inform the project unit and MCDB. Do not repair or remove anything until the insurer agrees, unless someone could be hurt.
+
+Questions can be sent to me at any time. I would much prefer a question now to a discussion after a transformer has been dropped.
+=== 29
+## Summary
+I do not recommend accepting the construction cover offered for Sanyati West in its present form. The reinsurer wants to exclude conductor theft, and the reason it gives is a loss record that Musasa Grid Company did not disclose. This paper is for the Insurance department and is not to be sent to the utility or its broker.
+
+## What has been offered
+| Item | Detail |
+| Insurer | Calder Wyke Underwriting |
+| Cover | Contractor's all risks, full contract value |
+| Contract value, estimated | USD 71.5 million |
+| Premium | USD 0.41 million |
+| Deductible | USD 150,000 |
+| Exclusion requested by the reinsurer | Conductor theft |
+
+## The undisclosed losses
+The proposal form asks for all losses in the last five years. The utility answered "none of significance". The reinsurer checked with other insurers in the market and found seven theft losses totalling USD 2.36 million in that period. All seven were thefts of conductor from lines under construction or recently finished.
+
+I spoke to a former adjuster who handled two of them. In both cases the line had been strung but not yet put under power, and the sections were left without guards over a weekend. Stolen conductor is melted and sold within days. Nothing was recovered.
+
+I do not think that the utility set out to deceive. The form was probably completed by someone who saw each loss as a small local matter. But seven are not small, and an insurer that learns of them after a claim could refuse to pay anything at all. That is the greater danger for MCDB. We could hold a policy for the full value that fails when it is needed.
+
+## How likely is another loss
+High. The route is long, parts of it are far from any settlement, and the conductor will hang without power for months while the substations are finished. The construction method makes it worse: the contractor is expected to string long sections at once to save money.
+
+## Options
+Accept the exclusion. The premium stays as it is and the contractor carries the risk. Bidders would add the cost to their prices, or would not notice the exclusion until later.
+
+Insist on full cover. The reinsurer has said that it will not provide this at any price that I could recommend.
+
+Accept a limit. Theft is covered up to a fixed amount each year, with conditions on guarding. I have sounded this out and the reinsurer did not refuse.
+
+## Position I recommend
+MCDB should accept a theft limit of USD 1.2 million a year instead of full cover. That would pay for one serious loss or several small ones. In return we should offer:
+- guards on every section that is strung and not yet under power
+- shorter sections, so that less conductor hangs without power at one time
+- a marked conductor, which is harder to sell
+- a full and corrected list of past losses, signed by the utility
+
+We should open by asking for full cover and move to the limit only when the reinsurer has agreed to the conditions. The figure should not appear in any message to the broker before then.
+
+## The conversation with the utility
+Someone must ask Musasa Grid Company to correct the form. I suggest that I do it in person and that we treat it as an error to be put right. If we accuse them, they will defend the answer, and then it becomes difficult for everyone.
+
+Legal should be told at the same time, because a false statement in the proposal form could affect the loan agreement too.
+
+## Next steps
+1. Meet the utility before the end of the year.
+2. Ask the reinsurer for wording on a theft limit.
+3. Do not confirm the cover until the corrected form is with the insurer.
+=== 30
+To: Ruvimbo Zinyama
+Cc: Kelvin Mwansa
+Subject: RE: Sanyati West: quote for construction cover
+Time: 10:50
+Reply: 2026-11-25T08:15:00
+
+Ruvimbo,
+
+Yes, the quote is in. Calder Wyke offers contractor's all risks cover on the estimated contract value of USD 71.5 million. The indicative premium is USD 0.41 million and the deductible is USD 150,000. The price is fair. The deductible is on the high side for a local contractor but not unusual.
+
+There is one real problem. The draft policy omits MCDB as co-insured. Without that, a claim could be settled between the insurer and the contractor and we would hear of it later. I have sent it back, and the corrected wording is due on 15 January 2027.
+
+That still works. Bids for the design-and-build contract are due on 12 March 2027, so bidders can see the agreed wording before they price.
+
+I will put a copy in the project folder when it arrives.
+
+Amílcar
+
+On 25 November 2026, Ruvimbo Zinyama wrote:
+> Amílcar,
+>
+> Has anything come back on construction cover for Sanyati West? Kelvin wants a line on it for his monthly report, and I said I would ask.
+>
+> Ruvimbo

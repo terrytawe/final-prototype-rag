@@ -1,0 +1,31 @@
+From: Nokuthula Dube <nokuthula.dube@mcdb.example>
+To: Tapiwa Mhaka <tapiwa.mhaka@mcdb.example>, Paulo Cossa <paulo.cossa@mcdb.example>
+Subject: RE: Ledgerwick: contract discussions
+Date: Tue, 08 Dec 2026 17:15:00 +0200
+Message-ID: <20261208151500.18@mcdb.example>
+In-Reply-To: <20261208123000.18@mcdb.example>
+References: <20261208123000.18@mcdb.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Both,
+
+On the money. The contract allows delay damages of at most USD 0.96 million, 15% of the USD 6.4 million price. We will claim the full amount and we will not get it. I would settle for a credit of USD 0.55 million and two years' free support. Do not mention either figure on any call that Ledgerwick attends. Let them make the first offer.
+
+On the security finding. PT-07 is now part of the negotiation whether we like it or not. No settlement is signed until it is fixed and Paulo has tested it again. Until then the test system comes off the external network, tonight please.
+
+Paulo, send them the technical detail through the secure channel, not by email.
+
+Nokuthula
+
+On 8 December 2026, Paulo Cossa wrote:
+> Nokuthula, Tapiwa,
+>
+> The outside testers have sent one finding that cannot wait. PT-07: the report export in the new system works without a login. Anyone who has the address can download a full list of borrowers with balances. I repeated it myself from my telephone.
+>
+> It is not yet fixed. Ledgerwick calls it "expected behaviour in test", which is not an answer.
+>
+> With go-live moved to 2 August 2027 there is time to correct it, but Baobab should not be reachable from outside until they do.
+>
+> Paulo

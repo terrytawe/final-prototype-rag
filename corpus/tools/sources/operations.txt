@@ -1,0 +1,214 @@
+=== 01
+## What the project does
+The Mwenda Plateau Rural Water Supply Project brings safe piped water to rural communities in Zambia that now depend on hand-dug wells and seasonal streams. It will build 240 solar water points and 3 treatment plants, together serving 118 villages. Each water point has a borehole, a solar pump, a raised tank and a small tap stand. The treatment plants serve the larger settlements, where groundwater alone is not enough.
+
+The project matters to MCDB for a simple reason. Time spent fetching water is time not spent farming, trading or at school, and the plateau communities told the preparation team that the dry season walk was their first concern.
+
+## Money and terms
+MCDB is lending USD 42.0 million to the Republic of Zambia through its finance ministry. The total cost is USD 50.4 million, and the government pays the remaining USD 8.4 million from its own budget. The loan runs for 20 years including 5 years' grace, at six-month Term SOFR plus 1.45%.
+
+| Milestone | Date |
+| Board approval | 19 June 2024 |
+| Loan agreement signed | 22 August 2024 |
+| Loan effective | 12 December 2024 |
+| All works complete | December 2028 |
+| Loan closing date | 30 June 2029 |
+
+All three conditions for effectiveness were met before the loan came into force. The government appointed a project coordinator, opened the project account and delivered the legal opinion on the loan agreement.
+
+## Who runs it
+The Mwenda Project Implementation Unit manages the work day to day. Its coordinator is Mabvuto Sakala. The unit buys the works and services, checks what is built, pays contractors and reports to the finance ministry and to MCDB. Contracts are let by international competitive bidding.
+
+On our side I lead the project from Operations. Colleagues who are contacted directly by district councils or by journalists should pass the request to me, and I will agree a reply with the coordinator.
+
+## Where we are
+The project is under implementation. At 30 September 2026, 74 of the 240 water points had been commissioned, meaning that the pump works, the water has passed its quality test and a village committee has taken over daily care. Teams are working outward from the eastern side of the plateau, so villages in the west will see activity later than their neighbours. That order follows the access roads and not any ranking of need.
+
+## Questions we are often asked
+Who owns a water point once it is finished? The district council owns it, and a village committee looks after it. Committee members are trained before handover, and at least one person in each committee learns to change filters and clean the panels.
+
+Do households pay? Committees set a small monthly contribution for spare parts. The project does not set the amount and does not collect it.
+
+Can a village be added? Not at present. The list of villages was agreed with the government during preparation, and a change would need a formal request from the finance ministry.
+
+## Use of this overview
+Please use the figures here when you prepare talking points or answer general enquiries. I will update the count of working water points after each quarter closes. If you find an older number in circulation, let me know and I will ask for it to be corrected.
+=== 02
+## Summary
+The mission visited the Mwenda Project Implementation Unit and eleven work sites from 9 to 20 November 2026. Boreholes are going well. The pipeline and treatment plant contract is not: it is now forecast to finish five months late. The mission rates progress towards the project's aim of 240 solar water points and 3 treatment plants for 118 villages as satisfactory on Lot 1 and unsatisfactory on Lot 2.
+
+## Status by contract
+| Contract | Contractor | Value | Mission view |
+| Lot 1, boreholes | Tembwe Drilling and Pumps | USD 11.6 million | On schedule |
+| Lot 2, pipelines and treatment plants | Kasolo Civil Works | USD 19.8 million | Behind schedule |
+| Lot 3, supervision | Arrowmere Water Consultants | USD 2.7 million | Adequate; site staffing thin |
+
+Lot 1. Tembwe had drilled 131 boreholes at 20 November 2026. The last confirmed count of commissioned water points is 74 of 240, taken at 30 September 2026. The gap between drilled and commissioned is mostly a matter of tank stands and water quality tests, not of drilling. The mission asked for a weekly list of sites waiting for a test.
+
+Lot 2. Physical progress is 38% against 55% planned. Foundations are complete at the first treatment plant and have started at the second. No work has begun at the third. Trenching has moved faster than pipe laying, and several kilometres of open trench need protection before the heavy rains.
+
+## Why Lot 2 is late
+Two causes explain most of the delay. The first is late approval of pipeline designs: drawings went back and forth between Kasolo and Arrowmere because the pressure calculations were incomplete. The second is slow pipe imports. Consignments were held at the border while the duty exemption papers were corrected.
+
+The contract handover date is 31 December 2027. The mission's forecast is 31 May 2028. This assumes that the remaining designs are approved by the end of January and that pipe deliveries become regular. If either slips, the forecast slips with it. The loan closing date is not affected at present.
+
+## Finance
+Disbursement stood at USD 17.3 million at 31 October 2026, or 41.2% of the USD 42.0 million loan. USD 0.92 million of the advance paid into the project account has not yet been documented. The coordinator, Mabvuto Sakala, undertook to send the missing records by 15 January 2027.
+
+## Site observations
+- At four completed water points the fencing had been left open and goats were at the tap stand. The village committees had not been given the key.
+- Workers at the first plant had helmets but not all had boots. The contractor's site manager corrected this while the mission was present.
+- Residents near the pipeline route asked when trenches across footpaths would be filled. No one could give them a date.
+
+## Agreed actions
+| Action | Owner | Due |
+| Submit all remaining pipeline designs | Kasolo | January 2027 |
+| Send a weekly list of untested water points | Implementation unit | Starting at once |
+| Document the outstanding advance | Mabvuto Sakala | 15 January 2027 |
+| Protect or fill open trenches | Kasolo, checked by Arrowmere | Before the heavy rains |
+
+## Next mission
+The next supervision mission is planned for April 2027. It should include a pipeline engineer, as this mission lacked one and had to rely on Arrowmere's account of the pressure calculations. I was not able to visit the third treatment plant site because the road was closed.
+=== 03
+To: Chipo Nyandoro
+Cc: Rudo Chikafu
+Subject: RE: Mwenda: options on the pipeline contract
+Time: 16:42
+Reply: 2026-12-02T10:05:00
+
+Chipo,
+
+Thank you. This is worse than I had understood.
+
+Please prepare a short paper for Rudo and me on terminating Lot 2. I have not decided. I want to see what it costs and how long a new tender takes before we say anything to the finance ministry.
+
+Our opening request to the borrower should be a recovery plan backed by a performance security. If that fails, our fallback is to cancel USD 3.6 million of the loan and rebid the treatment plants, leaving Kasolo to finish the pipelines only. Keep that figure between the three of us. If the borrower hears it early, the recovery plan is dead.
+
+Nothing to Kasolo, and nothing to Mabvuto Sakala for now.
+
+Tendai
+
+On 2 December 2026, Chipo Nyandoro wrote:
+> Tendai,
+>
+> Something I left out of the mission report because I could not confirm it in time. Two suppliers told me separately that Kasolo has not paid its pipe suppliers for four months. One has stopped deliveries. That explains the empty pipe yard better than the border story does.
+>
+> If it is right, handover on 31 May 2028 is optimistic. A contractor that cannot buy pipe cannot recover lost time on a USD 19.8 million contract.
+>
+> I see three choices: hold them to a recovery plan, reduce their scope, or terminate. Mwenda cannot stand still through another dry season. Which would you like me to work up?
+>
+> Chipo
+=== 04
+## Proposal
+Operations asks colleagues to note the start of appraisal for the Baía Serena Multipurpose Terminal in Nampula Province, Mozambique. The Credit Committee cleared the concept on 15 September 2026. Because the proposed loan is above USD 15 million, the final decision rests with the Board of Directors.
+
+## The project
+The terminal would have one 320-metre berth, a container yard and a bulk grain store. Its purpose is to give farmers and traders in the north of the country, and importers further inland, a port that can handle containers and loose grain at the same place. Today much of that cargo travels a long way by road to reach a suitable berth, and grain is often rebagged on the way.
+
+## Sponsors and structure
+The borrower would be a new project company, Terminal Baía Serena, S.A. It has two shareholders: Ondalta Logistics Holdings with 62% and Litoral Norte Participações with 38%. Ondalta brings experience of running terminals. Litoral Norte brings local knowledge and the warehousing business that will feed the grain store.
+
+The project is privately financed, with no sovereign guarantee. MCDB would be repaid only from the terminal's own income, so the quality of the sponsors, the contracts with cargo owners and the construction plan matter more than they would in a loan to a government.
+
+## Size
+The total cost is estimated at USD 124.0 million. MCDB is considering a senior loan of USD 35.0 million. The rest would come from the shareholders and from other lenders.
+
+## Why MCDB
+- The terminal links the three member economies. Grain and fertiliser for Zambia and Zimbabwe could use it as well as Mozambican cargo.
+- Commercial banks seldom lend for as long as a port needs. A development lender in the group gives them comfort to take part.
+- The sponsors have asked for help with environmental and social standards, where MCDB has more to offer than money.
+
+## What appraisal will examine
+| Topic | Main question |
+| Demand | Who will use the terminal, and what have they signed? |
+| Construction | Is the dredging estimate realistic? |
+| Environment | How will fishing communities keep access to the beach? |
+| Sponsors | Can they meet a cost overrun? |
+| Insurance | Is the required cover available? |
+
+The fishing question deserves early attention. Around the bay, boats are launched from the same stretch of sand that the berth would occupy. The sponsors have proposed a new landing site, but they have not yet shown it to the people who would use it. I would like our social specialist to be present when they do.
+
+## Next steps
+The team will collect the sponsors' studies, appoint technical advisers and plan a site visit. A fuller report will follow at the end of appraisal. Until then, please treat this note as a description of what has been proposed and not as a commitment to lend. Questions from outside the bank should come to me.
+=== 05
+## Status of this draft
+Draft for review by Legal and Insurance. The demand chapter is still missing the independent traffic study, and the dredging estimate has not been checked by our own engineer. Comments are welcome on everything else.
+
+## Transaction
+The borrower is Terminal Baía Serena, S.A., owned by Ondalta Logistics Holdings (62%) and Litoral Norte Participações (38%). Duarte Salvaterra, Ondalta's chief executive, leads for the sponsors. The project is privately financed, with no sovereign guarantee.
+
+| Source of funds | USD million | Share |
+| MCDB senior loan | 35.0 | |
+| Nordhavn Infrastructure Debt Fund | 31.8 | |
+| Banco Miradouro | 20.0 | |
+| Total debt | 86.8 | 70% |
+| Shareholders' equity | 37.2 | 30% |
+| Total cost | 124.0 | |
+
+The three lenders would rank equally and share one security package. In round terms the plan is debt of USD 86.8 million and equity of USD 37.2 million against a total cost of USD 124.0 million, with USD 35.0 million from MCDB.
+
+## Proposed terms
+- Tenor: 12 years including 3 years' grace
+- Margin: six-month Term SOFR plus 5.25%
+- Front-end fee of 1.25%
+- Minimum debt service cover: 1.25x, tested twice a year
+
+These are the terms sent to the sponsors. They are in line with the risk and have not been agreed.
+
+## Credit view
+The proposed internal rating is BB-. In the base case, debt service cover never falls below 1.48x, so the covenant leaves reasonable room. Strengths are an experienced operator, a simple construction contract and real demand for grain handling. The main weakness is that the terminal has no trading history. Income in the early years depends on a small number of cargo owners moving their business to a new port.
+
+## Security
+Lenders would take a share pledge over the project company, a mortgage over the concession rights, and assignment of accounts and insurances. A debt service reserve equal to six months of payments would be funded before the first repayment. Legal has been asked to confirm how the mortgage over concession rights is registered, and whether the port authority must give consent first.
+
+## Environmental and social matters
+The sponsors have now held two meetings with fishing cooperatives. The second went better than the first, mainly because someone brought a map. The proposed landing site is acceptable in principle, but the cooperatives want storage and ice there before the beach closes. The appraisal team supports this and would make it a condition of the loan.
+
+Dust from loose grain is the other concern. The design has covered conveyors, but the store's loading doors open towards the nearest houses. The sponsors' engineer agreed to look at turning the building round.
+
+## Timetable
+| Step | Date |
+| Comments on this draft | December 2026 |
+| Site visit | 18 to 22 January 2027 |
+| Final appraisal report | February 2027 |
+| Board date | 30 March 2027 |
+
+The Board date of 30 March 2027 holds only if the traffic study arrives before the site visit. The consultants have already missed one deadline.
+
+## Points on which I need help
+Legal: the consent question above. Insurance: whether cover for marine works can be placed with all lenders named. Finance: whether our funding plan allows a first drawdown in the second half of the year.
+=== 06
+## Purpose
+To agree how far the team may move when we meet Ondalta and Litoral Norte. This paper is for Tendai Marufu and the negotiating team only. Please do not forward it or quote it in the appraisal report.
+
+## Where the two sides stand
+Our offer to Terminal Baía Serena, S.A. is six-month Term SOFR plus 5.25%, with a front-end fee of 1.25%. Ondalta has come back asking for 4.25%. They say that another lender has offered that price. I do not believe a firm offer exists. They have refused to show it, and they went quiet when I asked about its tenor.
+
+| Item | Our offer | Sponsor's request | Lowest we should accept |
+| Margin | 5.25% | 4.25% | 4.60% |
+| Front-end fee | 1.25% | None | 0.90% |
+| Minimum debt service cover | 1.25x | 1.10x | 1.25x |
+
+## Recommended floor
+I recommend that we do not go below a margin of 4.60% or a front-end fee of 0.90%. Below that the loan no longer pays for the risk and for the work of supervising it. I would give ground on the fee first, because the sponsors care about cash at signing, and hold the margin for as long as possible.
+
+I would not trade the debt service covenant at all. The reason is in the next section.
+
+## The problem with demand
+The base case looks comfortable, with cover of 1.48x at its lowest. It rests on one customer. A grain importer accounts for 34% of forecast revenue and has signed only a letter of intent. It is not bound to bring a single tonne.
+
+If that customer does not sign, debt service cover falls to 1.09x. The terminal could still pay its lenders, but with almost nothing to spare, and any delay or repair would push it under. The sponsors know this. When I raised it, their finance team changed the subject to dredging.
+
+In my view a signed cargo contract should be a condition of first drawdown. If they cannot deliver it, we should ask the shareholders for a guarantee of debt service until they can.
+
+## How I would run the meeting
+- Open on the cargo contract, not on price. It is their weak point and they expect us to start with the margin.
+- Let them raise the margin. Answer that price depends on certainty of income.
+- Offer a lower fee in return for the signed contract.
+- Move on the margin only at the end, only once, and not below the floor.
+
+## If they walk away
+They may. I think it unlikely, because the other lenders have told them that they want a development bank in the group, and replacing us would cost them most of a year. If they do leave, we will have lost appraisal costs and some goodwill. That is better than a loan we would be nursing from its first repayment.
+
+## Decision requested
+Please confirm the floor, the condition on the cargo contract, and who speaks for us on price. I would prefer that only one person does. Last time three of us answered the same question, and the sponsors wrote down the lowest number.

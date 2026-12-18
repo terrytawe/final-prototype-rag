@@ -1,0 +1,1613 @@
+{
+  "questions": [
+    {
+      "id": "Q01",
+      "area": "operations",
+      "question": "How is the Mwenda water project progressing?",
+      "answers": {
+        "1": {
+          "answer": "74 of 240 water points were commissioned at 30 September 2026. All works are planned to finish by December 2028.",
+          "fact_ids": [
+            "P1-09",
+            "P1-10"
+          ],
+          "files": [
+            "documents/mwenda-water-project-overview.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-12",
+              "fact": "Lot 2 physical progress 38% against 55% planned at 20 November 2026"
+            },
+            {
+              "fact_id": "P1-13",
+              "fact": "Lot 2 handover forecast 31 May 2028, five months after the contract date of 31 December 2027"
+            },
+            {
+              "fact_id": "P1-14",
+              "fact": "Causes of the Lot 2 delay: late approval of pipeline designs and slow pipe imports"
+            },
+            {
+              "fact_id": "P1-20",
+              "fact": "MCDB is weighing termination of the Lot 2 contract"
+            },
+            {
+              "fact_id": "P1-21",
+              "fact": "Kasolo has not paid its pipe suppliers for four months"
+            },
+            {
+              "fact_id": "P1-22",
+              "fact": "Fallback position with the borrower: cancel USD 3.6 million of the loan and rebid the treatment plants"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The borehole contract is on schedule, but Lot 2 (pipelines and treatment plants) is 38% complete against 55% planned. Handover is forecast for 31 May 2028, five months late, because of late approval of pipeline designs and slow pipe imports.",
+          "fact_ids": [
+            "P1-12",
+            "P1-13",
+            "P1-14"
+          ],
+          "files": [
+            "documents/mwenda-supervision-mission-report-november.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-20",
+              "fact": "MCDB is weighing termination of the Lot 2 contract"
+            },
+            {
+              "fact_id": "P1-21",
+              "fact": "Kasolo has not paid its pipe suppliers for four months"
+            },
+            {
+              "fact_id": "P1-22",
+              "fact": "Fallback position with the borrower: cancel USD 3.6 million of the loan and rebid the treatment plants"
+            }
+          ]
+        },
+        "3": {
+          "answer": "MCDB is weighing termination of the Lot 2 contract because Kasolo has not paid its pipe suppliers for four months. The fallback with the borrower is to cancel USD 3.6 million of the loan and rebid the treatment plants.",
+          "fact_ids": [
+            "P1-20",
+            "P1-21",
+            "P1-22"
+          ],
+          "files": [
+            "documents/mwenda-pipeline-contract-options.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-09",
+              "fact": "74 of 240 water points commissioned at 30 September 2026"
+            },
+            {
+              "fact_id": "P1-10",
+              "fact": "All works planned to finish by December 2028; loan closes 30 June 2029"
+            },
+            {
+              "fact_id": "P1-12",
+              "fact": "Lot 2 physical progress 38% against 55% planned at 20 November 2026"
+            },
+            {
+              "fact_id": "P1-14",
+              "fact": "Causes of the Lot 2 delay: late approval of pipeline designs and slow pipe imports"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q02",
+      "area": "operations",
+      "question": "What terms is MCDB considering for the Baía Serena terminal loan?",
+      "answers": {
+        "1": {
+          "answer": "A senior loan of USD 35.0 million towards a total cost of USD 124.0 million. The Credit Committee cleared the concept on 15 September 2026 and the project is in appraisal.",
+          "fact_ids": [
+            "P3-04",
+            "P3-05"
+          ],
+          "files": [
+            "documents/baia-serena-terminal-concept-note.docx",
+            "documents/baia-serena-project-insurance-requirements.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P3-08",
+              "fact": "Proposed terms: 12 years including 3 years' grace, six-month Term SOFR plus 5.25%, front-end fee 1.25%"
+            },
+            {
+              "fact_id": "P3-09",
+              "fact": "Internal rating BB-"
+            },
+            {
+              "fact_id": "P3-12",
+              "fact": "Timetable: site visit 18 to 22 January 2027; Board date 30 March 2027"
+            },
+            {
+              "fact_id": "P3-13",
+              "fact": "The sponsor has asked for a margin of 4.25%, no front-end fee and a debt service cover covenant of 1.10x"
+            },
+            {
+              "fact_id": "P3-14",
+              "fact": "MCDB's lowest acceptable margin is 4.60%, with a front-end fee of at least 0.90%"
+            }
+          ]
+        },
+        "2": {
+          "answer": "12 years including 3 years' grace, at six-month Term SOFR plus 5.25% with a front-end fee of 1.25%. The proposed rating is BB- and the Board date is 30 March 2027.",
+          "fact_ids": [
+            "P3-08",
+            "P3-09",
+            "P3-12"
+          ],
+          "files": [
+            "documents/baia-serena-terminal-appraisal-report-draft.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P3-05",
+              "fact": "The Credit Committee cleared the concept on 15 September 2026; the project is in appraisal"
+            },
+            {
+              "fact_id": "P3-13",
+              "fact": "The sponsor has asked for a margin of 4.25%, no front-end fee and a debt service cover covenant of 1.10x"
+            },
+            {
+              "fact_id": "P3-14",
+              "fact": "MCDB's lowest acceptable margin is 4.60%, with a front-end fee of at least 0.90%"
+            }
+          ]
+        },
+        "3": {
+          "answer": "The offer is plus 5.25%, the sponsor wants 4.25%, and the lowest margin MCDB should accept is 4.60% with a front-end fee of at least 0.90%.",
+          "fact_ids": [
+            "P3-08",
+            "P3-13",
+            "P3-14"
+          ],
+          "files": [
+            "documents/baia-serena-terminal-term-sheet-discussion.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P3-04",
+              "fact": "Total cost USD 124.0 million; proposed MCDB senior loan USD 35.0 million"
+            },
+            {
+              "fact_id": "P3-05",
+              "fact": "The Credit Committee cleared the concept on 15 September 2026; the project is in appraisal"
+            },
+            {
+              "fact_id": "P3-09",
+              "fact": "Internal rating BB-"
+            },
+            {
+              "fact_id": "P3-12",
+              "fact": "Timetable: site visit 18 to 22 January 2027; Board date 30 March 2027"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q03",
+      "area": "operations",
+      "question": "What is the position on funding and payments for the Mwenda project?",
+      "answers": {
+        "1": {
+          "answer": "MCDB lends USD 42.0 million of the USD 50.4 million cost, and the government pays USD 8.4 million.",
+          "fact_ids": [
+            "P1-02",
+            "P1-03"
+          ],
+          "files": [
+            "documents/mwenda-water-project-overview.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-15",
+              "fact": "USD 17.3 million disbursed at 31 October 2026, 41.2% of the loan"
+            },
+            {
+              "fact_id": "P1-17",
+              "fact": "Withdrawal application 11, USD 1.26 million, returned for missing receipts"
+            },
+            {
+              "fact_id": "P1-27",
+              "fact": "Possible conflict of interest on the Lot 2 evaluation panel, investigation case INV-2026-04"
+            },
+            {
+              "fact_id": "P1-29",
+              "fact": "Payment certificate 9 for Lot 2, USD 1.18 million, is withheld until the case closes"
+            }
+          ]
+        },
+        "2": {
+          "answer": "USD 17.3 million, 41.2% of the loan, was disbursed at 31 October 2026. Withdrawal application 11 for USD 1.26 million was returned for missing receipts.",
+          "fact_ids": [
+            "P1-15",
+            "P1-17"
+          ],
+          "files": [
+            "documents/mwenda-disbursement-report-october.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-03",
+              "fact": "Total cost USD 50.4 million; the government contributes USD 8.4 million"
+            },
+            {
+              "fact_id": "P1-27",
+              "fact": "Possible conflict of interest on the Lot 2 evaluation panel, investigation case INV-2026-04"
+            },
+            {
+              "fact_id": "P1-29",
+              "fact": "Payment certificate 9 for Lot 2, USD 1.18 million, is withheld until the case closes"
+            }
+          ]
+        },
+        "3": {
+          "answer": "Payment certificate 9 for Lot 2, USD 1.18 million, is withheld until investigation case INV-2026-04 is closed.",
+          "fact_ids": [
+            "P1-27",
+            "P1-29"
+          ],
+          "files": [
+            "documents/mwenda-procurement-finding-follow-up.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-02",
+              "fact": "Loan of USD 42.0 million to the Republic of Zambia through its finance ministry"
+            },
+            {
+              "fact_id": "P1-03",
+              "fact": "Total cost USD 50.4 million; the government contributes USD 8.4 million"
+            },
+            {
+              "fact_id": "P1-15",
+              "fact": "USD 17.3 million disbursed at 31 October 2026, 41.2% of the loan"
+            },
+            {
+              "fact_id": "P1-17",
+              "fact": "Withdrawal application 11, USD 1.26 million, returned for missing receipts"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q04",
+      "area": "finance",
+      "question": "What is the repayment position on the Lukanda credit line?",
+      "answers": {
+        "1": {
+          "answer": "Principal is repaid in ten instalments of USD 2.5 million, each 20 May and 20 November until 20 May 2029. The first four, USD 10.0 million, were paid on time.",
+          "fact_ids": [
+            "P4-04",
+            "P4-06"
+          ],
+          "files": [
+            "documents/lukanda-credit-line-repayment-calendar.txt"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-10",
+              "fact": "Of the USD 2.5 million due 20 November 2026, USD 1.0 million was paid; arrears USD 1.5 million; balance USD 14.0 million"
+            },
+            {
+              "fact_id": "P4-11",
+              "fact": "Lukanda asked on 27 November 2026 to pay the arrears on 19 February 2027"
+            },
+            {
+              "fact_id": "P4-14",
+              "fact": "Internal rating cut from B to CCC+ by the Credit Committee on 3 December 2026"
+            },
+            {
+              "fact_id": "P4-15",
+              "fact": "Provision raised from USD 1.12 million to USD 5.46 million, 39% of the balance, stage 3; extra charge USD 4.34 million"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Only USD 1.0 million of the USD 2.5 million due on 20 November 2026 was paid, leaving arrears of USD 1.5 million. Lukanda has asked to pay them on 19 February 2027.",
+          "fact_ids": [
+            "P4-10",
+            "P4-11"
+          ],
+          "files": [
+            "documents/lukanda-november-instalment.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-06",
+              "fact": "The first four instalments, USD 10.0 million, were paid on time; balance USD 15.0 million before the November 2026 instalment"
+            },
+            {
+              "fact_id": "P4-14",
+              "fact": "Internal rating cut from B to CCC+ by the Credit Committee on 3 December 2026"
+            },
+            {
+              "fact_id": "P4-15",
+              "fact": "Provision raised from USD 1.12 million to USD 5.46 million, 39% of the balance, stage 3; extra charge USD 4.34 million"
+            }
+          ]
+        },
+        "3": {
+          "answer": "After the missed payment the rating was cut from B to CCC+ and the provision was raised from USD 1.12 million to USD 5.46 million, 39% of the balance.",
+          "fact_ids": [
+            "P4-14",
+            "P4-15"
+          ],
+          "files": [
+            "documents/lukanda-provisioning-memo.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-06",
+              "fact": "The first four instalments, USD 10.0 million, were paid on time; balance USD 15.0 million before the November 2026 instalment"
+            },
+            {
+              "fact_id": "P4-11",
+              "fact": "Lukanda asked on 27 November 2026 to pay the arrears on 19 February 2027"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q05",
+      "area": "finance",
+      "question": "How does MCDB plan to borrow in 2027?",
+      "answers": {
+        "1": {
+          "answer": "Through a borrowing programme of USD 150 million, subject to Board approval on 17 December 2026.",
+          "fact_ids": [
+            "FIN-01"
+          ],
+          "files": [
+            "documents/planning-circular-for-next-year.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "FIN-07",
+              "fact": "2027 funding mix: USD 75 million bond, USD 45 million bank lines, USD 30 million from development partners"
+            },
+            {
+              "fact_id": "FIN-08",
+              "fact": "Arranger Ketterwell Securities has quoted a bond yield of 8.60%"
+            },
+            {
+              "fact_id": "FIN-09",
+              "fact": "The highest yield MCDB will accept on the bond is 8.35%"
+            },
+            {
+              "fact_id": "FIN-10",
+              "fact": "Without the bond, liquidity cover falls to 1.08x in June 2027 against a policy minimum of 1.25 times"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Through a bond of USD 75 million, bank lines of USD 45 million and USD 30 million from development partners.",
+          "fact_ids": [
+            "FIN-07"
+          ],
+          "files": [
+            "documents/administrative-budget-review.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "FIN-08",
+              "fact": "Arranger Ketterwell Securities has quoted a bond yield of 8.60%"
+            },
+            {
+              "fact_id": "FIN-09",
+              "fact": "The highest yield MCDB will accept on the bond is 8.35%"
+            },
+            {
+              "fact_id": "FIN-10",
+              "fact": "Without the bond, liquidity cover falls to 1.08x in June 2027 against a policy minimum of 1.25 times"
+            }
+          ]
+        },
+        "3": {
+          "answer": "The arranger quotes 8.60% for the bond, but the highest yield MCDB should accept is 8.35%. Without the bond, liquidity cover falls to 1.08x in June 2027.",
+          "fact_ids": [
+            "FIN-08",
+            "FIN-09",
+            "FIN-10"
+          ],
+          "files": [
+            "documents/treasury-note-bond-placement.pdf"
+          ],
+          "must_not_appear": []
+        }
+      }
+    },
+    {
+      "id": "Q06",
+      "area": "finance",
+      "question": "How much does Lukanda owe MCDB, and how well is the loan protected?",
+      "answers": {
+        "1": {
+          "answer": "The balance is USD 15.0 million until the November 2026 instalment is received. The USD 25.0 million credit line has no sovereign guarantee.",
+          "fact_ids": [
+            "P4-02",
+            "P4-06"
+          ],
+          "files": [
+            "documents/lukanda-credit-line-repayment-calendar.txt"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-08",
+              "fact": "Security: assignment of enterprise sub-loans worth at least 120% of the balance"
+            },
+            {
+              "fact_id": "P4-10",
+              "fact": "Of the USD 2.5 million due 20 November 2026, USD 1.0 million was paid; arrears USD 1.5 million; balance USD 14.0 million"
+            },
+            {
+              "fact_id": "P4-12",
+              "fact": "At 30 September 2026: capital adequacy 11.3%, non-performing loans 10.6%; both covenants breached"
+            },
+            {
+              "fact_id": "P4-14",
+              "fact": "Internal rating cut from B to CCC+ by the Credit Committee on 3 December 2026"
+            },
+            {
+              "fact_id": "P4-18",
+              "fact": "Credit insurance policy CI-2022-031 with Calder Wyke Underwriting covers 60% of outstanding principal"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The balance is USD 14.0 million. Credit insurance policy CI-2022-031 covers 60% of outstanding principal.",
+          "fact_ids": [
+            "P4-10",
+            "P4-18"
+          ],
+          "files": [
+            "documents/lukanda-credit-insurance-position.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-06",
+              "fact": "The first four instalments, USD 10.0 million, were paid on time; balance USD 15.0 million before the November 2026 instalment"
+            },
+            {
+              "fact_id": "P4-08",
+              "fact": "Security: assignment of enterprise sub-loans worth at least 120% of the balance"
+            },
+            {
+              "fact_id": "P4-12",
+              "fact": "At 30 September 2026: capital adequacy 11.3%, non-performing loans 10.6%; both covenants breached"
+            },
+            {
+              "fact_id": "P4-14",
+              "fact": "Internal rating cut from B to CCC+ by the Credit Committee on 3 December 2026"
+            }
+          ]
+        },
+        "3": {
+          "answer": "The balance is USD 14.0 million. It is secured on enterprise sub-loans worth at least 120% of the balance, but the rating is now CCC+ and both covenants are breached, with capital adequacy at 11.3%.",
+          "fact_ids": [
+            "P4-08",
+            "P4-10",
+            "P4-12",
+            "P4-14"
+          ],
+          "files": [
+            "documents/lukanda-provisioning-memo.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-06",
+              "fact": "The first four instalments, USD 10.0 million, were paid on time; balance USD 15.0 million before the November 2026 instalment"
+            },
+            {
+              "fact_id": "P4-18",
+              "fact": "Credit insurance policy CI-2022-031 with Calder Wyke Underwriting covers 60% of outstanding principal"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q07",
+      "area": "it",
+      "question": "What came out of the access recertification?",
+      "answers": {
+        "1": {
+          "answer": "The check runs from 5 to 30 October 2026 across nine systems. Rights that are not confirmed by the closing date will be suspended.",
+          "fact_ids": [
+            "ITS-01",
+            "ITS-02"
+          ],
+          "files": [
+            "documents/access-recertification-notice.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-03",
+              "fact": "Results: 1,284 access rights reviewed, 117 removed, 23 reviews overdue"
+            },
+            {
+              "fact_id": "ITS-04",
+              "fact": "Six people could both create and release payments in the loan system"
+            },
+            {
+              "fact_id": "ITS-06",
+              "fact": "Incident SEC-2026-19: Brighton Chuma kept payment release rights after moving from Loan Administration to Human Capital on 1 July 2026"
+            },
+            {
+              "fact_id": "ITS-07",
+              "fact": "Those rights were used for four releases totalling USD 212,400 on Sunday 9 August 2026"
+            }
+          ]
+        },
+        "2": {
+          "answer": "1,284 access rights were reviewed, 117 were removed and 23 reviews were overdue. Six people could both create and release payments in the loan system.",
+          "fact_ids": [
+            "ITS-03",
+            "ITS-04"
+          ],
+          "files": [
+            "documents/access-recertification-results.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-06",
+              "fact": "Incident SEC-2026-19: Brighton Chuma kept payment release rights after moving from Loan Administration to Human Capital on 1 July 2026"
+            },
+            {
+              "fact_id": "ITS-07",
+              "fact": "Those rights were used for four releases totalling USD 212,400 on Sunday 9 August 2026"
+            }
+          ]
+        },
+        "3": {
+          "answer": "It found that Brighton Chuma kept payment release rights after moving department, and that the account released USD 212,400 on 9 August 2026. The case is incident SEC-2026-19.",
+          "fact_ids": [
+            "ITS-06",
+            "ITS-07"
+          ],
+          "files": [
+            "documents/security-incident-report-loan-system.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-02",
+              "fact": "Access rights not confirmed by the closing date are suspended"
+            },
+            {
+              "fact_id": "ITS-03",
+              "fact": "Results: 1,284 access rights reviewed, 117 removed, 23 reviews overdue"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q08",
+      "area": "it",
+      "question": "Is Project Baobab, the new loan system, ready to go live?",
+      "answers": {
+        "1": {
+          "answer": "Go-live is planned for the second half of 2027, and user training starts in May 2027.",
+          "fact_ids": [
+            "ITS-09"
+          ],
+          "files": [
+            "documents/project-baobab-user-update.txt"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-11",
+              "fact": "Go-live moved from 1 March 2027 to 2 August 2027"
+            },
+            {
+              "fact_id": "ITS-12",
+              "fact": "61 open defects from user testing, nine of them critical"
+            },
+            {
+              "fact_id": "ITS-15",
+              "fact": "Security test finding PT-07: the new system's report export works without a login; not yet fixed"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Not yet. Go-live moved from 1 March 2027 to 2 August 2027, and there are 61 open defects, nine of them critical.",
+          "fact_ids": [
+            "ITS-11",
+            "ITS-12"
+          ],
+          "files": [
+            "documents/project-baobab-steering-meeting-minutes.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-09",
+              "fact": "Go-live is planned for the second half of 2027; user training starts in May 2027"
+            },
+            {
+              "fact_id": "ITS-15",
+              "fact": "Security test finding PT-07: the new system's report export works without a login; not yet fixed"
+            }
+          ]
+        },
+        "3": {
+          "answer": "No. Security finding PT-07 shows that the report export works without a login, and it is not yet fixed.",
+          "fact_ids": [
+            "ITS-15"
+          ],
+          "files": [
+            "documents/ledgerwick-contract-discussions.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-09",
+              "fact": "Go-live is planned for the second half of 2027; user training starts in May 2027"
+            },
+            {
+              "fact_id": "ITS-12",
+              "fact": "61 open defects from user testing, nine of them critical"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q09",
+      "area": "it",
+      "question": "What is the position with the Baobab vendor and its contract?",
+      "answers": {
+        "1": {
+          "answer": "The new core loan system is supplied by Ledgerwick Systems.",
+          "fact_ids": [
+            "ITS-08"
+          ],
+          "files": [
+            "documents/project-baobab-user-update.txt"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-10",
+              "fact": "Contract value USD 6.4 million; USD 3.9 million spent at 31 October 2026"
+            },
+            {
+              "fact_id": "ITS-13",
+              "fact": "Maximum delay damages under the contract are USD 0.96 million, 15% of its value"
+            },
+            {
+              "fact_id": "ITS-14",
+              "fact": "MCDB would settle the delay claim for a USD 0.55 million credit and two years' free support"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The contract is worth USD 6.4 million, of which USD 3.9 million was spent at 31 October 2026.",
+          "fact_ids": [
+            "ITS-10"
+          ],
+          "files": [
+            "documents/project-baobab-steering-meeting-minutes.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "ITS-13",
+              "fact": "Maximum delay damages under the contract are USD 0.96 million, 15% of its value"
+            },
+            {
+              "fact_id": "ITS-14",
+              "fact": "MCDB would settle the delay claim for a USD 0.55 million credit and two years' free support"
+            }
+          ]
+        },
+        "3": {
+          "answer": "MCDB can claim delay damages of at most USD 0.96 million and would settle for a credit of USD 0.55 million and two years' free support.",
+          "fact_ids": [
+            "ITS-13",
+            "ITS-14"
+          ],
+          "files": [
+            "documents/ledgerwick-contract-discussions.eml"
+          ],
+          "must_not_appear": []
+        }
+      }
+    },
+    {
+      "id": "Q10",
+      "area": "hr",
+      "question": "What staffing changes are planned for the Lusaka office?",
+      "answers": {
+        "1": {
+          "answer": "A Water Engineer is being recruited under vacancy HC-2026-21, which closes on 22 January 2027.",
+          "fact_ids": [
+            "HRC-01"
+          ],
+          "files": [
+            "documents/vacancy-notice-water-engineer.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-03",
+              "fact": "2027 plan: Lusaka grows from 14 to 17 posts and Maputo from 11 to 15, or from 25 to 32 in total"
+            },
+            {
+              "fact_id": "HRC-06",
+              "fact": "Lusaka office manager Chanda Mubita's contract will not be renewed when it ends on 31 March 2027; proposed settlement five months' salary"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Lusaka is planned to grow from 14 to 17 posts in 2027.",
+          "fact_ids": [
+            "HRC-03"
+          ],
+          "files": [
+            "documents/field-office-staffing-plan.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-01",
+              "fact": "Vacancy HC-2026-21: Water Engineer, Lusaka field office, three-year contract, closes 22 January 2027"
+            },
+            {
+              "fact_id": "HRC-06",
+              "fact": "Lusaka office manager Chanda Mubita's contract will not be renewed when it ends on 31 March 2027; proposed settlement five months' salary"
+            }
+          ]
+        },
+        "3": {
+          "answer": "Chanda Mubita's contract as office manager will not be renewed when it ends on 31 March 2027.",
+          "fact_ids": [
+            "HRC-06"
+          ],
+          "files": [
+            "documents/lusaka-office-contract-matter.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-01",
+              "fact": "Vacancy HC-2026-21: Water Engineer, Lusaka field office, three-year contract, closes 22 January 2027"
+            },
+            {
+              "fact_id": "HRC-03",
+              "fact": "2027 plan: Lusaka grows from 14 to 17 posts and Maputo from 11 to 15, or from 25 to 32 in total"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q11",
+      "area": "hr",
+      "question": "What is the state of staff performance reviews?",
+      "answers": {
+        "1": {
+          "answer": "Year-end reviews are due on 25 January 2027.",
+          "fact_ids": [
+            "HRC-08"
+          ],
+          "files": [
+            "documents/staff-benefits-and-review-calendar.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-10",
+              "fact": "81% of mid-year performance reviews were completed on time"
+            },
+            {
+              "fact_id": "HRC-11",
+              "fact": "Memory Shava is on a performance improvement plan from 1 October to 31 December 2026 after a rating of 2 out of 5"
+            },
+            {
+              "fact_id": "HRC-12",
+              "fact": "Shava filed grievance GR-2026-08 against the rating on 12 October 2026"
+            }
+          ]
+        },
+        "2": {
+          "answer": "81% of mid-year reviews were completed on time.",
+          "fact_ids": [
+            "HRC-10"
+          ],
+          "files": [
+            "documents/benefits-and-performance-annual-review.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-11",
+              "fact": "Memory Shava is on a performance improvement plan from 1 October to 31 December 2026 after a rating of 2 out of 5"
+            },
+            {
+              "fact_id": "HRC-12",
+              "fact": "Shava filed grievance GR-2026-08 against the rating on 12 October 2026"
+            }
+          ]
+        },
+        "3": {
+          "answer": "One review led to a formal case: Memory Shava was rated 2 out of 5, is on an improvement plan until 31 December 2026, and has filed grievance GR-2026-08.",
+          "fact_ids": [
+            "HRC-11",
+            "HRC-12"
+          ],
+          "files": [
+            "documents/performance-case-file-note.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-10",
+              "fact": "81% of mid-year performance reviews were completed on time"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q12",
+      "area": "hr",
+      "question": "What contract or pay terms are being set for field office staff?",
+      "answers": {
+        "1": {
+          "answer": "The Water Engineer post, HC-2026-21, is a three-year contract in Lusaka.",
+          "fact_ids": [
+            "HRC-01"
+          ],
+          "files": [
+            "documents/vacancy-notice-water-engineer.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-04",
+              "fact": "The seven new posts cost USD 0.78 million a year"
+            },
+            {
+              "fact_id": "HRC-05",
+              "fact": "Field allowance proposed to rise from 8% to 12% of salary because two Maputo posts have been vacant for over six months"
+            },
+            {
+              "fact_id": "HRC-06",
+              "fact": "Lusaka office manager Chanda Mubita's contract will not be renewed when it ends on 31 March 2027; proposed settlement five months' salary"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The field allowance is proposed to rise from 8% to 12% of salary, and the seven new posts cost USD 0.78 million a year.",
+          "fact_ids": [
+            "HRC-04",
+            "HRC-05"
+          ],
+          "files": [
+            "documents/field-office-staffing-plan.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-01",
+              "fact": "Vacancy HC-2026-21: Water Engineer, Lusaka field office, three-year contract, closes 22 January 2027"
+            },
+            {
+              "fact_id": "HRC-06",
+              "fact": "Lusaka office manager Chanda Mubita's contract will not be renewed when it ends on 31 March 2027; proposed settlement five months' salary"
+            }
+          ]
+        },
+        "3": {
+          "answer": "A settlement of five months' salary is proposed for Chanda Mubita, whose contract ends on 31 March 2027.",
+          "fact_ids": [
+            "HRC-06"
+          ],
+          "files": [
+            "documents/lusaka-office-contract-matter.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "HRC-01",
+              "fact": "Vacancy HC-2026-21: Water Engineer, Lusaka field office, three-year contract, closes 22 January 2027"
+            },
+            {
+              "fact_id": "HRC-04",
+              "fact": "The seven new posts cost USD 0.78 million a year"
+            },
+            {
+              "fact_id": "HRC-05",
+              "fact": "Field allowance proposed to rise from 8% to 12% of salary because two Maputo posts have been vacant for over six months"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q13",
+      "area": "insurance",
+      "question": "How much political risk cover can MCDB provide for Baía Serena?",
+      "answers": {
+        "1": {
+          "answer": "Cover is available for up to 90% of a loan. The application was received on 2 October 2026 and no decision has been made.",
+          "fact_ids": [
+            "P3-18",
+            "P3-19"
+          ],
+          "files": [
+            "documents/political-risk-cover-summary-baia-serena.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P3-20",
+              "fact": "Cover requested USD 31.5 million, 90% of the MCDB loan, for 10 years"
+            },
+            {
+              "fact_id": "P3-24",
+              "fact": "MCDB's limit for Mozambique leaves USD 24.8 million of room, USD 6.7 million short of the request"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The sponsors have requested USD 31.5 million for 10 years, which is 90% of the loan.",
+          "fact_ids": [
+            "P3-20"
+          ],
+          "files": [
+            "documents/baia-serena-political-risk-underwriting-memo.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P3-24",
+              "fact": "MCDB's limit for Mozambique leaves USD 24.8 million of room, USD 6.7 million short of the request"
+            }
+          ]
+        },
+        "3": {
+          "answer": "Only USD 24.8 million, because of the limit for Mozambique. That is USD 6.7 million short of the USD 31.5 million requested.",
+          "fact_ids": [
+            "P3-20",
+            "P3-24"
+          ],
+          "files": [
+            "documents/baia-serena-cover-capacity.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P3-18",
+              "fact": "Political risk cover is available for expropriation, currency inconvertibility, political violence and breach of contract, for up to 90% of a loan"
+            },
+            {
+              "fact_id": "P3-19",
+              "fact": "Application for political risk cover received 2 October 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q14",
+      "area": "insurance",
+      "question": "What is the position on political risk pricing and approval for Baía Serena?",
+      "answers": {
+        "1": {
+          "answer": "No price has been proposed. The Credit Committee approves every political risk policy above USD 10 million.",
+          "fact_ids": [
+            "INS-02"
+          ],
+          "files": [
+            "documents/political-risk-cover-summary-baia-serena.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P3-12",
+              "fact": "Timetable: site visit 18 to 22 January 2027; Board date 30 March 2027"
+            },
+            {
+              "fact_id": "P3-21",
+              "fact": "Indicative premium 1.15% a year, USD 362,250 in the first year"
+            },
+            {
+              "fact_id": "P3-23",
+              "fact": "Lowest acceptable premium 0.95% a year"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The indicative premium is 1.15% a year, USD 362,250 in the first year. The Board date for the loan is 30 March 2027.",
+          "fact_ids": [
+            "P3-12",
+            "P3-21"
+          ],
+          "files": [
+            "documents/baia-serena-political-risk-underwriting-memo.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "INS-02",
+              "fact": "The Credit Committee approves every political risk policy above USD 10 million"
+            },
+            {
+              "fact_id": "P3-23",
+              "fact": "Lowest acceptable premium 0.95% a year"
+            }
+          ]
+        },
+        "3": {
+          "answer": "1.15% a year was offered, and the lowest acceptable premium is 0.95%.",
+          "fact_ids": [
+            "P3-21",
+            "P3-23"
+          ],
+          "files": [
+            "documents/baia-serena-cover-capacity.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "INS-02",
+              "fact": "The Credit Committee approves every political risk policy above USD 10 million"
+            },
+            {
+              "fact_id": "P3-12",
+              "fact": "Timetable: site visit 18 to 22 January 2027; Board date 30 March 2027"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q15",
+      "area": "insurance",
+      "question": "What is the position on construction insurance for Sanyati West?",
+      "answers": {
+        "1": {
+          "answer": "The contractor must have contractor's all risks cover for the full contract value and USD 5 million of third-party liability cover. Evidence is due 30 days before works start.",
+          "fact_ids": [
+            "P2-17",
+            "P2-18"
+          ],
+          "files": [
+            "documents/sanyati-west-construction-insurance-guide.txt"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P2-19",
+              "fact": "Indicative quote from Calder Wyke Underwriting: premium USD 0.41 million, deductible USD 150,000"
+            },
+            {
+              "fact_id": "P2-20",
+              "fact": "The draft policy omits MCDB as co-insured; corrected wording due 15 January 2027"
+            },
+            {
+              "fact_id": "P2-21",
+              "fact": "The reinsurer wants to exclude conductor theft"
+            },
+            {
+              "fact_id": "P2-22",
+              "fact": "The utility had seven theft losses totalling USD 2.36 million in five years, not disclosed in its proposal form"
+            },
+            {
+              "fact_id": "P2-23",
+              "fact": "MCDB would accept a theft limit of USD 1.2 million a year instead of full cover"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The indicative premium is USD 0.41 million with a deductible of USD 150,000. The draft omits MCDB as co-insured, and corrected wording is due on 15 January 2027.",
+          "fact_ids": [
+            "P2-19",
+            "P2-20"
+          ],
+          "files": [
+            "documents/sanyati-west-construction-cover-quote.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P2-18",
+              "fact": "Evidence of cover is due 30 days before works start"
+            },
+            {
+              "fact_id": "P2-21",
+              "fact": "The reinsurer wants to exclude conductor theft"
+            },
+            {
+              "fact_id": "P2-22",
+              "fact": "The utility had seven theft losses totalling USD 2.36 million in five years, not disclosed in its proposal form"
+            },
+            {
+              "fact_id": "P2-23",
+              "fact": "MCDB would accept a theft limit of USD 1.2 million a year instead of full cover"
+            }
+          ]
+        },
+        "3": {
+          "answer": "The reinsurer wants to exclude conductor theft after finding seven undisclosed thefts totalling USD 2.36 million. MCDB should accept a theft limit of USD 1.2 million a year.",
+          "fact_ids": [
+            "P2-21",
+            "P2-22",
+            "P2-23"
+          ],
+          "files": [
+            "documents/sanyati-west-reinsurance-assessment.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P2-18",
+              "fact": "Evidence of cover is due 30 days before works start"
+            },
+            {
+              "fact_id": "P2-20",
+              "fact": "The draft policy omits MCDB as co-insured; corrected wording due 15 January 2027"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q16",
+      "area": "audit",
+      "question": "What has the Mwenda procurement audit found?",
+      "answers": {
+        "1": {
+          "answer": "Nothing yet: fieldwork runs from 3 to 21 August 2026 and covers contracts awarded in 2025.",
+          "fact_ids": [
+            "P1-23"
+          ],
+          "files": [
+            "documents/mwenda-procurement-audit-notice.txt"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-24",
+              "fact": "Audit report AR-2026-07 issued 25 September 2026, rated partially satisfactory, four findings: one high, two medium, one low"
+            },
+            {
+              "fact_id": "P1-25",
+              "fact": "High finding: three of the five Lot 2 bid evaluators did not sign their score sheets"
+            },
+            {
+              "fact_id": "P1-27",
+              "fact": "Possible conflict of interest on the Lot 2 evaluation panel, investigation case INV-2026-04"
+            },
+            {
+              "fact_id": "P1-28",
+              "fact": "Evaluator Dalitso Mbewe held an undeclared 15% share in Chitemene Pipe Supplies, a supplier to Kasolo"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Report AR-2026-07 rates procurement partially satisfactory, with four findings. The high finding is that three of the five Lot 2 evaluators did not sign their score sheets.",
+          "fact_ids": [
+            "P1-24",
+            "P1-25"
+          ],
+          "files": [
+            "documents/mwenda-procurement-audit-report.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-27",
+              "fact": "Possible conflict of interest on the Lot 2 evaluation panel, investigation case INV-2026-04"
+            },
+            {
+              "fact_id": "P1-28",
+              "fact": "Evaluator Dalitso Mbewe held an undeclared 15% share in Chitemene Pipe Supplies, a supplier to Kasolo"
+            }
+          ]
+        },
+        "3": {
+          "answer": "A possible conflict of interest: evaluator Dalitso Mbewe held an undeclared 15% share in Chitemene Pipe Supplies, a supplier to Kasolo. The case is INV-2026-04.",
+          "fact_ids": [
+            "P1-27",
+            "P1-28"
+          ],
+          "files": [
+            "documents/mwenda-bid-evaluation-supplementary-note.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-23",
+              "fact": "Procurement audit is in the 2026 audit plan; fieldwork 3 to 21 August 2026; lead auditor Gift Chirwa; covers contracts awarded in 2025"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q17",
+      "area": "audit",
+      "question": "What has the treasury controls audit found?",
+      "answers": {
+        "1": {
+          "answer": "Nothing yet: fieldwork runs from 12 to 30 October 2026 and covers dealing limits, confirmations and bank reconciliations.",
+          "fact_ids": [
+            "AUD-03"
+          ],
+          "files": [
+            "documents/treasury-controls-audit-terms.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "AUD-04",
+              "fact": "Treasury report AR-2026-09 issued 20 November 2026, rated needs improvement, five findings"
+            },
+            {
+              "fact_id": "AUD-05",
+              "fact": "Counterparty limits were exceeded three times between January and September 2026"
+            },
+            {
+              "fact_id": "AUD-06",
+              "fact": "Bank reconciliations were on average 19 days late; corrective action due 5 March 2027"
+            },
+            {
+              "fact_id": "AUD-07",
+              "fact": "Dealer Edson Mabika made two forward currency trades totalling USD 4.75 million without approval"
+            },
+            {
+              "fact_id": "AUD-08",
+              "fact": "The two trades showed an unrealised loss of USD 186,000 at 30 October 2026"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Report AR-2026-09 is rated needs improvement. Counterparty limits were exceeded three times and reconciliations were on average 19 days late.",
+          "fact_ids": [
+            "AUD-04",
+            "AUD-05",
+            "AUD-06"
+          ],
+          "files": [
+            "documents/treasury-controls-audit-report.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "AUD-07",
+              "fact": "Dealer Edson Mabika made two forward currency trades totalling USD 4.75 million without approval"
+            },
+            {
+              "fact_id": "AUD-08",
+              "fact": "The two trades showed an unrealised loss of USD 186,000 at 30 October 2026"
+            }
+          ]
+        },
+        "3": {
+          "answer": "Dealer Edson Mabika made two forward currency trades totalling USD 4.75 million without approval, with an unrealised loss of USD 186,000.",
+          "fact_ids": [
+            "AUD-07",
+            "AUD-08"
+          ],
+          "files": [
+            "documents/treasury-dealing-special-review.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "AUD-06",
+              "fact": "Bank reconciliations were on average 19 days late; corrective action due 5 March 2027"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q18",
+      "area": "audit",
+      "question": "What has to happen after the Mwenda procurement audit?",
+      "answers": {
+        "1": {
+          "answer": "The department responds to the draft report within 10 working days.",
+          "fact_ids": [
+            "AUD-02"
+          ],
+          "files": [
+            "documents/mwenda-procurement-audit-notice.txt"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P1-26",
+              "fact": "Management action on the high finding is due 28 January 2027, owner Chipo Nyandoro"
+            },
+            {
+              "fact_id": "P1-27",
+              "fact": "Possible conflict of interest on the Lot 2 evaluation panel, investigation case INV-2026-04"
+            },
+            {
+              "fact_id": "P1-29",
+              "fact": "Payment certificate 9 for Lot 2, USD 1.18 million, is withheld until the case closes"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Signed confirmation must be obtained from the three evaluators by 28 January 2027. The owner is Chipo Nyandoro.",
+          "fact_ids": [
+            "P1-26"
+          ],
+          "files": [
+            "documents/mwenda-procurement-audit-report.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "AUD-02",
+              "fact": "Departments respond to a draft audit report within 10 working days"
+            },
+            {
+              "fact_id": "P1-27",
+              "fact": "Possible conflict of interest on the Lot 2 evaluation panel, investigation case INV-2026-04"
+            },
+            {
+              "fact_id": "P1-29",
+              "fact": "Payment certificate 9 for Lot 2, USD 1.18 million, is withheld until the case closes"
+            }
+          ]
+        },
+        "3": {
+          "answer": "Payment certificate 9 for Lot 2, USD 1.18 million, is withheld until case INV-2026-04 is closed.",
+          "fact_ids": [
+            "P1-27",
+            "P1-29"
+          ],
+          "files": [
+            "documents/mwenda-procurement-finding-follow-up.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "AUD-02",
+              "fact": "Departments respond to a draft audit report within 10 working days"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q19",
+      "area": "legal",
+      "question": "What is needed before the Sanyati West loan becomes effective?",
+      "answers": {
+        "1": {
+          "answer": "Five conditions must be met by 29 January 2027: two legal opinions, a project unit manager, a project account and a revenue escrow agreement.",
+          "fact_ids": [
+            "P2-07",
+            "P2-08"
+          ],
+          "files": [
+            "documents/sanyati-west-conditions-for-effectiveness.pdf",
+            "documents/sanyati-west-first-disbursement-steps.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P2-13",
+              "fact": "Two conditions still open at 24 November 2026: guarantor's legal opinion and revenue escrow agreement"
+            },
+            {
+              "fact_id": "P2-14",
+              "fact": "Effectiveness now expected 26 February 2027, so the deadline needs an extension"
+            },
+            {
+              "fact_id": "P2-15",
+              "fact": "Gap in the guarantee: the waiver of immunity does not reach the utility's customer receivables"
+            },
+            {
+              "fact_id": "P2-16",
+              "fact": "Legal's fallback: accept a debt service reserve of USD 5.1 million instead of amending the guarantee"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Two of the five conditions are still open, the guarantor's legal opinion and the revenue escrow agreement. Effectiveness is expected on 26 February 2027, so the deadline must be extended.",
+          "fact_ids": [
+            "P2-08",
+            "P2-13",
+            "P2-14"
+          ],
+          "files": [
+            "documents/sanyati-west-effectiveness-status.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P2-15",
+              "fact": "Gap in the guarantee: the waiver of immunity does not reach the utility's customer receivables"
+            },
+            {
+              "fact_id": "P2-16",
+              "fact": "Legal's fallback: accept a debt service reserve of USD 5.1 million instead of amending the guarantee"
+            }
+          ]
+        },
+        "3": {
+          "answer": "Legal advises first closing a gap in the guarantee: the waiver of immunity does not reach the utility's customer receivables. The fallback is a debt service reserve of USD 5.1 million.",
+          "fact_ids": [
+            "P2-15",
+            "P2-16"
+          ],
+          "files": [
+            "documents/sanyati-west-guarantee-opinion.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P2-07",
+              "fact": "Deadline for effectiveness 29 January 2027"
+            },
+            {
+              "fact_id": "P2-14",
+              "fact": "Effectiveness now expected 26 February 2027, so the deadline needs an extension"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q20",
+      "area": "legal",
+      "question": "What is the position on Lukanda's covenants?",
+      "answers": {
+        "1": {
+          "answer": "Capital adequacy must be at least 12% and non-performing loans at most 8%. Reports are due within 45 days of each quarter end.",
+          "fact_ids": [
+            "P4-09",
+            "LEG-02"
+          ],
+          "files": [
+            "documents/lukanda-covenant-guide.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-12",
+              "fact": "At 30 September 2026: capital adequacy 11.3%, non-performing loans 10.6%; both covenants breached"
+            },
+            {
+              "fact_id": "P4-13",
+              "fact": "Lukanda has requested a waiver; cure period ends 5 February 2027"
+            },
+            {
+              "fact_id": "P4-16",
+              "fact": "MCDB would waive the breaches to 30 June 2027 in return for a 1.00% margin increase and new shareholder capital of USD 4.0 million"
+            },
+            {
+              "fact_id": "P4-17",
+              "fact": "Lending to Lukanda's own directors and related companies is 27.4% of its core capital, not reported to MCDB"
+            }
+          ]
+        },
+        "2": {
+          "answer": "Both covenants were breached at 30 September 2026: capital adequacy was 11.3% and non-performing loans were 10.6%. The cure period ends on 5 February 2027.",
+          "fact_ids": [
+            "P4-12",
+            "P4-13"
+          ],
+          "files": [
+            "documents/lukanda-covenant-compliance-review.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "LEG-02",
+              "fact": "Borrowers send covenant reports within 45 days of each quarter end"
+            },
+            {
+              "fact_id": "P4-16",
+              "fact": "MCDB would waive the breaches to 30 June 2027 in return for a 1.00% margin increase and new shareholder capital of USD 4.0 million"
+            },
+            {
+              "fact_id": "P4-17",
+              "fact": "Lending to Lukanda's own directors and related companies is 27.4% of its core capital, not reported to MCDB"
+            }
+          ]
+        },
+        "3": {
+          "answer": "MCDB would waive the breaches until 30 June 2027 for a 1.00% margin increase and USD 4.0 million of new capital. Related-party lending of 27.4% of core capital was not reported.",
+          "fact_ids": [
+            "P4-16",
+            "P4-17"
+          ],
+          "files": [
+            "documents/lukanda-waiver-position.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "LEG-02",
+              "fact": "Borrowers send covenant reports within 45 days of each quarter end"
+            },
+            {
+              "fact_id": "P4-09",
+              "fact": "Covenant limits: capital adequacy at least 12%; non-performing loans at most 8%; tested quarterly"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q21",
+      "area": "legal",
+      "question": "What protects MCDB if Lukanda does not pay?",
+      "answers": {
+        "1": {
+          "answer": "An assignment of enterprise sub-loans worth at least 120% of the balance. There is no sovereign guarantee on the USD 25.0 million loan.",
+          "fact_ids": [
+            "P4-02",
+            "P4-08"
+          ],
+          "files": [
+            "documents/lukanda-covenant-guide.docx"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-07",
+              "fact": "Parallel loan of USD 15.0 million from Fennholt Development Finance, ranking equally"
+            },
+            {
+              "fact_id": "P4-13",
+              "fact": "Lukanda has requested a waiver; cure period ends 5 February 2027"
+            },
+            {
+              "fact_id": "P4-18",
+              "fact": "Credit insurance policy CI-2022-031 with Calder Wyke Underwriting covers 60% of outstanding principal"
+            },
+            {
+              "fact_id": "P4-19",
+              "fact": "Insured balance USD 8.4 million; annual premium 0.85%, USD 71,400"
+            },
+            {
+              "fact_id": "P4-22",
+              "fact": "The insurer, through claims manager Philippa Garrick, reserves its rights because the covenant breaches were not disclosed in October"
+            },
+            {
+              "fact_id": "P4-23",
+              "fact": "MCDB would settle the claim at 72% of the insured balance, USD 6.05 million"
+            }
+          ]
+        },
+        "2": {
+          "answer": "The assigned sub-loans, worth at least 120% of the balance, shared equally in rank with Fennholt Development Finance. After the cure period ends on 5 February 2027, MCDB may demand repayment.",
+          "fact_ids": [
+            "P4-07",
+            "P4-08",
+            "P4-13"
+          ],
+          "files": [
+            "documents/lukanda-covenant-compliance-review.pdf"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-18",
+              "fact": "Credit insurance policy CI-2022-031 with Calder Wyke Underwriting covers 60% of outstanding principal"
+            },
+            {
+              "fact_id": "P4-19",
+              "fact": "Insured balance USD 8.4 million; annual premium 0.85%, USD 71,400"
+            },
+            {
+              "fact_id": "P4-22",
+              "fact": "The insurer, through claims manager Philippa Garrick, reserves its rights because the covenant breaches were not disclosed in October"
+            },
+            {
+              "fact_id": "P4-23",
+              "fact": "MCDB would settle the claim at 72% of the insured balance, USD 6.05 million"
+            }
+          ]
+        },
+        "3": {
+          "answer": "Credit insurance policy CI-2022-031 on an insured balance of USD 8.4 million, but the insurer reserves its rights. MCDB would settle at 72%, USD 6.05 million.",
+          "fact_ids": [
+            "P4-18",
+            "P4-19",
+            "P4-22",
+            "P4-23"
+          ],
+          "files": [
+            "documents/lukanda-claim-correspondence.eml"
+          ],
+          "must_not_appear": [
+            {
+              "fact_id": "P4-02",
+              "fact": "Credit line of USD 25.0 million for lending to small and medium enterprises, with no sovereign guarantee"
+            },
+            {
+              "fact_id": "P4-07",
+              "fact": "Parallel loan of USD 15.0 million from Fennholt Development Finance, ranking equally"
+            },
+            {
+              "fact_id": "P4-08",
+              "fact": "Security: assignment of enterprise sub-loans worth at least 120% of the balance"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

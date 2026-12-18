@@ -1,0 +1,54 @@
+[project]
+name = "scope"
+version = "0.1.0"
+description = "Entitlement-scoped retrieval: questions are answered only from documents the asker may see."
+authors = [
+    { email = "ttawemak@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "auth",
+    "anthropic>=2.3.0",
+    "chromadb>=1.5.9",
+    "fastapi>=0.162.0",
+    "httpx>=0.28.1",
+    "ollama>=0.6.3",
+    "pydantic>=2.14.1",
+    "pydantic-settings>=2.16.1",
+    "pypdf>=6.21.2",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.32",
+    "uvicorn>=0.54.0",
+]
+
+[tool.uv.sources]
+auth = { path = "../auth", editable = true }
+
+[build-system]
+requires = ["uv_build>=0.12.16,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+demo = [
+    "auth[langchain]>=0.1.0",
+    "langchain-chroma>=1.1.0",
+    "langchain-ollama>=1.1.0",
+]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.17.2",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-third-party = ["auth"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:chromadb.*"]

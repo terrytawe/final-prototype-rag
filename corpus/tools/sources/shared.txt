@@ -1,0 +1,251 @@
+=== 43
+## Who this guide is for
+Finance and Legal staff who work on the Sanyati West Transmission Line Project in Zimbabwe, and the borrower's project unit. It explains the path from a signed agreement to the first payment. Most delays in a first payment come from a missing signature or a form sent to the wrong person, and both can be avoided.
+
+## The loan in brief
+| Item | Detail |
+| Borrower | Musasa Grid Company, a state-owned utility |
+| Guarantor | Republic of Zimbabwe, through its finance ministry |
+| Amount | USD 68.0 million |
+| Term | 18 years including 4 years' grace |
+| Interest | Six-month Term SOFR plus 1.80% |
+| Approved by the Board | 24 March 2026 |
+| Agreements signed | 9 July 2026 |
+| Deadline for effectiveness | 29 January 2027 |
+
+## Step 1: make the loan effective
+No payment is possible until the loan is effective. Five conditions must be met first:
+- legal opinion for the guarantor
+- legal opinion for the borrower
+- manager of the project unit appointed
+- project account opened
+- revenue escrow agreement signed
+
+The borrower sends the documents to Legal. When the list is complete, Legal confirms in writing that all conditions are met. Loan Administration opens the loan in the system only after it has received that letter.
+
+## Step 2: tell us who may sign
+The borrower sends specimen signatures of the people who may sign withdrawal applications. We ask for at least two. The form must be signed by the head of the utility, and the signatures must be originals and not scans. If one of the people leaves, send a new form at once.
+
+This step can be done while the conditions in step 1 are still being completed, and we recommend it.
+
+## Step 3: ask for the first payment
+The first disbursement is an advance of up to USD 6.8 million, which is 10% of the loan, paid into the project account. The Sanyati West Project Unit, led by Rutendo Masvaure, prepares the withdrawal application. It must include:
+1. the signed application form
+2. a short forecast of what the advance will pay for over the next six months
+3. the details of the project account, exactly as the bank writes them
+
+The advance is not a grant and it is not a reserve. It pays for small and early costs, such as the project unit's equipment, surveys and advertising of contracts. Large contracts are paid directly to the contractor later on.
+
+## Step 4: we check and pay
+Loan Administration checks the form, the signatures and the account details. If everything is right, payment is normally made within 10 days. If something is missing we write to the project unit and the time starts again when we receive the answer.
+
+The guarantor receives a copy of the payment notice.
+
+## Step 5: account for the advance
+The project unit keeps every invoice and receipt and sends us a statement of what has been spent. The advance is topped up against those documents. Money that is not documented cannot be replaced, and in the end it must be returned.
+
+## Who does what
+| Question | Ask |
+| Are the conditions met? | Osvaldo Bila, Legal |
+| Is the form correct? Has the payment been made? | Mutale Bwembya, Finance |
+| What may the advance be used for? | Mulenga Kapasa, Operations |
+
+## Common mistakes
+- Account names that differ by one word from the bank's records
+- Forms signed by a deputy who is not on the list
+- Applications sent before the loan is effective, which have to be sent again
+- Receipts collected in a box until the end of the year
+=== 44
+## Purpose
+This note sets out the insurance that the Baía Serena Multipurpose Terminal must have if MCDB lends to it. It has been agreed between Insurance and Operations, so that the sponsors hear the same thing from both of us.
+
+## The project
+The terminal would be built in Nampula Province, Mozambique, with one 320-metre berth, a container yard and a bulk grain store. Total cost is USD 124.0 million and the proposed MCDB loan is USD 35.0 million. The borrower would be a project company owned by Ondalta Logistics Holdings and Litoral Norte Participações. The project is privately financed, with no sovereign guarantee. The Credit Committee cleared the concept on 15 September 2026 and appraisal is under way.
+
+Because no government stands behind the loan, the terminal itself is the main source of repayment. If it is damaged and not insured, there is nothing else.
+
+## Required insurance
+| Cover | What it protects | Requirement |
+| Property all risks | Berth, buildings, cranes and stores | Full cost of replacement |
+| Marine liability | Damage to ships, and pollution from port work | Amount set after the adviser's report |
+| Third-party liability | Injury to others and damage to their property | USD 10 million |
+| Business interruption | Lost income while the terminal cannot work | 12 months |
+
+All lenders must be named as loss payees. This means that a large payment from an insurer goes first to an account controlled by the lenders, who then agree how it is used, normally for repair.
+
+## During construction and afterwards
+The list above applies from the day the terminal opens. While it is being built, the contractor carries insurance for the works. The two must meet without a gap. The handover date is often uncertain, and a terminal that has been handed over but is not yet insured by its owner is the case we most want to avoid.
+
+## Independent adviser
+An independent insurance adviser, paid by the sponsors and answering to the lenders, must report before appraisal ends. The adviser will say:
+- whether the cover above can be bought at a reasonable price
+- how much marine liability cover the terminal needs
+- whether the largest likely loss from a cyclone has been estimated properly
+- which local insurers must take part by law, and how strong they are
+
+The last point needs care. Where part of the risk has to be placed locally, the local insurer usually passes most of it on to others abroad. The lenders will want the right to be paid directly by those others.
+
+## What the sponsors should do now
+1. Propose two or three firms for the role of adviser. MCDB and the other lenders will choose one.
+2. Send the preliminary design and the study of storms and waves.
+3. Name one person who will answer insurance questions.
+
+## What Operations and Insurance will do
+Operations, through Inês Machava, will include the requirements in the appraisal and pass on any change in the design. Insurance will review the adviser's report and confirm that the final policies match it. As with every project, requests concerning cover come to Insurance before appraisal ends.
+
+## Frequently asked by sponsors
+Can we accept a higher deductible to save money? Perhaps. It depends on how much cash the company keeps. Ask the adviser to show the effect.
+
+Is business interruption cover really needed? Yes. A crane can be repaired in weeks or replaced in many months. The loan payments continue in both cases.
+
+Can we use the group policy of one of the shareholders? Only if the terminal has its own limit within it, which a loss elsewhere in the group cannot use up.
+=== 45
+## Summary
+At 31 October 2026 MCDB had disbursed USD 17.3 million, or 41.2% of the USD 42.0 million loan for the Mwenda Plateau Rural Water Supply Project in Zambia. Payments are regular, but two matters need attention: an application that had to be returned, and an advance that has not been fully documented.
+
+## Disbursement by category
+| Category | USD million |
+| Lot 1, boreholes | 6.9 |
+| Lot 2, pipelines and treatment plants | 6.2 |
+| Supervision | 1.3 |
+| Implementation unit | 0.9 |
+| Advance to the project account | 2.0 |
+| Total | 17.3 |
+
+Lot 1, with Tembwe Drilling and Pumps, has drawn USD 6.9 million of a contract worth USD 11.6 million. Lot 2, with Kasolo Civil Works, has drawn USD 6.2 million against USD 19.8 million. For a contract signed in the same year, that is low. It reflects slower work on site and not slower payment by us. Lot 3, supervision by Arrowmere Water Consultants, is paid monthly against timesheets, from a contract of USD 2.7 million.
+
+## Application returned
+Withdrawal application 11, for USD 1.26 million, was returned because receipts were missing. The application covered a mix of contractor payments and unit expenses. The contractor invoices were in order. The expenses were supported by a list with no receipts behind it.
+
+We offered to pay the contractor part at once if the unit sent it as a separate application. The unit preferred to complete the whole package. That is its choice, but it means that a correct invoice is waiting for someone else's fuel receipts.
+
+## Project account advance
+The unit holds an advance of USD 2.0 million, of which USD 0.92 million has not yet been documented. Documents are due on 15 January 2027. Until they arrive we will not add to the advance.
+
+I do not think that the money is missing. The unit's coordinator, Mabvuto Sakala, has shown us the bank statements, and the spending matches the work plan. The weakness is in collecting paper from the district offices. One of them sends its receipts by bus.
+
+## Forecast
+| Period | USD million |
+| Disbursed to 31 October 2026 | 17.3 |
+| Forecast for 2027 | 13.5 |
+
+The forecast for 2027 is USD 13.5 million. It is lower than the unit's own estimate. The unit assumed that Lot 2 would keep to its contract handover date of 31 December 2027. Operations now expects 31 May 2028, so some large payments move into the following year. The loan closing date of 30 June 2029 is not affected.
+
+## Actions
+| Action | Owner | Due |
+| Send application 11 again, complete | Implementation unit | As soon as possible |
+| Document the USD 0.92 million | Mabvuto Sakala | 15 January 2027 |
+| Update the forecast after the mission | Mutale Bwembya, Chipo Nyandoro | December 2026 |
+| Show the unit how to scan and send receipts | Loan Administration | Early 2027 |
+
+## Points for Operations
+The supervision mission is in the field from 9 to 20 November 2026. Please raise the receipts with the coordinator in person. A visit achieves more than our last four messages did. If there is time, please also ask the districts whether they know what we need. I have the impression that nobody has told them.
+
+## Points for Treasury
+Payments for the rest of this year will be small unless application 11 comes back soon. If it does, expect one payment of that amount before the holidays.
+=== 46
+## Summary
+Lukanda Commercial Bank plc in Zambia has missed part of a loan payment. The loan is covered by credit insurance. This note explains what the policy covers, how much is insured today and what must be done by when. It is for Finance and Insurance, because each of us holds half of the information that the insurer will ask for.
+
+## The missed payment
+Of the instalment of USD 2.5 million due on 20 November 2026, Lukanda paid USD 1.0 million. Arrears are USD 1.5 million. The balance of the original USD 25.0 million loan is now USD 14.0 million.
+
+## The policy
+| Item | Detail |
+| Policy | CI-2022-031 |
+| Insurer | Calder Wyke Underwriting |
+| Share covered | 60% of outstanding principal |
+| Insured balance today | USD 8.4 million |
+| Annual premium | 0.85% of the insured balance |
+| Premium at today's balance | USD 71,400 |
+
+The policy covers principal only. Interest, default interest and our own costs are not insured. The insured balance falls each time Lukanda repays, so it was higher before the November payment and will be lower again if the arrears are paid.
+
+## Key dates
+A missed payment must be notified to the insurer within 21 days, which means by 11 December 2026. This is the date that matters most. A late notice gives the insurer a reason to refuse, and it would be a poor way to lose a claim.
+
+A claim can follow after 180 days, on 19 May 2027. The waiting period gives the borrower time to pay. By chance it ends on the day before the next instalment falls due.
+
+| Date | Event |
+| 20 November 2026 | Payment due and partly missed |
+| 11 December 2026 | Last day to notify the insurer |
+| 19 May 2027 | First day on which a claim can be made |
+| 20 May 2027 | Next instalment due |
+
+## What we need from Finance
+1. The payment notice sent to Lukanda for November
+2. Proof of the amount received and its value date
+3. A statement of the account from the first disbursement
+4. Confirmation that the premium has been paid to date
+
+The fourth item sounds trivial. Please check it first. A policy with an unpaid premium is not much of a policy.
+
+## What Insurance will do
+I will prepare the notice and send it once I have the papers. Kelvin Mwansa will sign it. After that I will be the single contact for the insurer, and I ask colleagues not to answer its questions directly, even simple ones.
+
+## What can harm a claim
+- Agreeing to a new payment date without the insurer's consent
+- Releasing any of the security
+- Telling the borrower that the loan is insured
+- Gaps in our own record of calls and letters
+
+The first point is urgent. If the borrower proposes a new date, we may acknowledge the letter, but we may not accept until the insurer has agreed. I understand how tempting it is to say yes to a reasonable request.
+
+## Effect on Finance's figures
+Please do not count the insured amount as a recovery in the cash forecast. A claim cannot be made before May, and the insurer then has time to examine it. If the premium for next year is being budgeted, use USD 71,400 as an upper figure, since the balance should go down and not up.
+=== 47
+To: Chipo Nyandoro
+Cc: Tendai Marufu; Beatriz Langa
+Subject: RE: Mwenda: follow-up of the procurement finding
+Time: 12:15
+Reply: 2026-12-04T09:30:00
+
+Chipo,
+
+Please hold it. Payment certificate 9 for Lot 2, USD 1.18 million to Kasolo, stays unpaid until case INV-2026-04 is closed. Beatriz and Tendai have agreed this.
+
+You know the background: three of the five evaluators did not sign their score sheets, and we are looking at a possible conflict of interest on the evaluation panel. I cannot tell you more about the person or the interest. Please do not ask the unit about it, even indirectly.
+
+If Kasolo asks, say that the certificate is "under review". That is true, and it is all they need to hear.
+
+Your action on the score sheets is still due on 28 January 2027. Please carry on with the two evaluators you have already reached and leave the third to us.
+
+I know what this does to the programme on site. If the contractor threatens to stop work, call Beatriz and not the unit.
+
+Gift
+
+On 4 December 2026, Chipo Nyandoro wrote:
+> Gift,
+>
+> Kasolo's certificate 9 is on my desk and the works it covers are real; I saw them on the mission. Can I approve it? Each week I hold it costs us progress on Mwenda.
+>
+> Chipo
+=== 48
+To: Kudzai Rusere; Tsitsi Matsika
+Cc: Kelvin Mwansa
+Subject: FW: Lukanda: credit insurance claim
+Time: 09:40
+Reply: 2026-12-10T08:05:00
+
+Kudzai, Tsitsi,
+
+Below is the insurer's answer. We notified the missed payment, USD 1.5 million, on 8 December 2026, inside the 21 days, so they cannot say that we were late on that.
+
+Their point is the covenants. Capital at 11.3% and bad loans at 10.6% were in a report we had from Lukanda, and we did not pass it on in October. Policy CI-2022-031 says that we must report "material changes". I think they have half a case.
+
+A claim can be made from 19 May 2027. On an insured balance of USD 8.4 million, Kelvin's view, and mine, is that MCDB should settle at 72%, USD 6.05 million, and not spend two years arguing over the rest. Please tell us if you see it differently. The figure must not reach the insurer.
+
+Kudzai, could you draft a reply that admits nothing?
+
+Amílcar
+
+On 10 December 2026, Philippa Garrick, Claims Manager, Calder Wyke Underwriting, wrote:
+> Dear Amílcar Tembe,
+>
+> Our reference CW-4471. We acknowledge your notice of a potential claim.
+>
+> We understand that the borrower was in breach of two financial covenants at the end of September. This was not disclosed to us in October. We therefore reserve our rights under the policy, including the right to decline cover.
+>
+> Please send all covenant reports received this year.
+>
+> Philippa Garrick

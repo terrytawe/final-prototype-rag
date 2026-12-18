@@ -1,0 +1,212 @@
+=== 13
+To: All line managers <line.managers@mcdb.example>
+Cc: Nokuthula Dube; Paulo Cossa
+Time: 09:05
+
+Dear managers,
+
+Our yearly check of who can use which system runs from 5 to 30 October 2026. It covers nine systems, including email, the loan system, payroll and the document store.
+
+What you need to do:
+
+1. Open the link you will receive on the first day.
+2. Go through the list of people in your team and the access rights each one holds.
+3. Confirm the rights that are still needed and remove the ones that are not.
+
+Please look at each line. If someone changed jobs this year, their old rights may still be there. If you do not recognise a system or a right, ask me before you confirm it.
+
+Access rights that are not confirmed by the closing date will be suspended. Getting them back takes a new request and a day or two of waiting, so it is easier to do the review on time.
+
+Most teams need less than half an hour. I will run two drop-in sessions in the training room for anyone who would like to do it together.
+
+Thank you for your help. It is a dull job and it matters.
+
+Wezi Phiri
+Access Management Lead
+Mosi Corridor Development Bank
+=== 14
+## Summary
+To: Nokuthula Dube, Head of IT. Copy: Paulo Cossa, Information Security Manager.
+
+Access recertification ran from 5 to 30 October 2026 across nine systems. Managers reviewed 1,284 access rights and removed 117 of them. 23 reviews were still overdue when the exercise closed. The check also showed that six people could both create and release payments in the loan system, which our rules do not allow.
+
+| Measure | Result |
+| Access rights reviewed | 1,284 |
+| Access rights removed | 117 |
+| Reviews overdue at closing | 23 |
+| People with conflicting payment rights | 6 |
+
+## What was removed, and why
+Most removals were ordinary. People had moved team and kept rights from their old job, or had been given temporary access for a project that had since finished. The document store had the largest number of these, because folder rights are granted by hand and nobody is prompted to take them away.
+
+A smaller group were accounts of contractors whose work had ended. All were already locked, so nobody could have signed in, but they should have been deleted and not only locked.
+
+## Overdue reviews
+The 23 overdue reviews belong to a small number of managers. Two were on leave and had not named a deputy. The others had opened the list and not finished it. As announced in the notice to managers, rights that were not confirmed are suspended. We made one exception: rights needed to run the daily payment file were kept for a few days so that payments did not stop. That exception has now ended.
+
+## Conflicting rights in the loan system
+Nobody should be able to create and release the same payment. Six people could. In most cases the cause is the way the loan system bundles rights into roles: anyone who covers for a colleague receives the whole role, not the one right they need. It was not possible to fix this during the exercise without leaving Loan Administration short of people who can release.
+
+I propose the following:
+- Split the payment role in two, so that creating and releasing can be granted separately.
+- Until that is done, require a second person to approve any payment released by one of the six.
+- Ask the project team for the new loan system to confirm that the same bundle is not being copied across.
+
+## Open actions
+| Action | Owner | Due |
+| Finish the overdue reviews | Line managers | 16 December 2026 |
+| Remove the conflicting payment rights | Wezi Phiri | 16 December 2026 |
+| Delete locked contractor accounts | Wezi Phiri | 16 December 2026 |
+| Name a deputy reviewer for every team | Line managers | Before the next exercise |
+
+All overdue reviews and conflicting rights must be cleared by 16 December 2026.
+
+## Lessons
+The exercise worked better than last year, mainly because managers saw plain descriptions instead of system codes. The payroll system was the exception: its rights are still listed as codes, and several managers admitted that they confirmed everything because they could not tell what it meant. A confirmation given like that is worth nothing. I would like to rewrite those descriptions before we run the exercise again.
+
+Finally, I suggest running the exercise in two halves next year. Nine systems in one month is too much for the larger teams.
+=== 15
+## Incident
+Reference: SEC-2026-19. Reported to: Nokuthula Dube, Head of IT. This report names a member of staff. Please do not forward it or store it in a shared folder.
+
+## What happened
+Brighton Chuma moved from Loan Administration to Human Capital on 1 July 2026. Chuma's right to release payments in the loan system should have ended on that day. It did not. The right was found during access recertification, which ran from 5 to 30 October 2026, when Chuma's new manager asked why a person in Human Capital had a role in the loan system.
+
+The system log shows that the right had been used. On Sunday 9 August 2026 the account released four payments totalling USD 212,400.
+
+## Timeline
+| Date | Event |
+| 1 July 2026 | Chuma moves to Human Capital; access is not changed |
+| 9 August 2026 | Four releases, USD 212,400 in total, from Chuma's account |
+| October 2026 | The right is found during recertification and removed the same day |
+| 13 November 2026 | This report |
+
+## What we know
+- The four payments were genuine. Each matches an approved invoice and went to the correct account. No money appears to be missing.
+- The releases were made from inside the bank's network, on a computer in Loan Administration and not on Chuma's own.
+- The account was signed in with the correct password. There was no failed attempt before it.
+- Chuma was one of the people who could both create and release payments. The log shows that another person had created these four.
+
+## What we do not know
+We do not know who was at the keyboard. Chuma says that the team in Loan Administration was short of people that weekend and telephoned to ask for help. Chuma does not remember whether they came to the office or gave the password over the telephone. The building's entry records for that Sunday are incomplete because the reader at the side door was out of order.
+
+If Chuma came in, this is a failure to remove access. If the password was shared, it is a serious breach of policy by at least two people. I do not want to guess which.
+
+## Cause
+Nobody told Access Management about the transfer. Human Capital updated the staff record, Loan Administration said goodbye, and each assumed that the other had informed us. There is no automatic link between the staff record and system access.
+
+## Action taken
+- Chuma's loan system role was removed and the password was changed.
+- The four payments were checked again by someone outside Loan Administration.
+- Log records for the whole of August were copied and locked, so that they cannot be altered.
+
+## Recommendations
+1. Human Capital and Legal should decide whether to open a formal inquiry. IT should not question staff any further.
+2. Every transfer should create an automatic request to review access on the day it takes effect.
+3. Payment releases at weekends should raise an alert to the Head of Loan Administration and to me.
+4. The side door reader should be repaired. It had been reported twice.
+
+## My view
+I have no evidence of dishonesty. I do have evidence that a person with no reason to release payments could do so for more than three months, and that we found out by chance. The next one may not be a genuine invoice.
+=== 16
+## What is changing
+Project Baobab replaces the core loan system, the program we use to record loans, send payment notices and post receipts. The present system is old, slow at month end, and difficult to connect to anything else. The new one is supplied by Ledgerwick Systems and has been set up for the way MCDB works.
+
+If you use the loan system every day, this affects you. If you only read reports from it, you will see a new layout and not much else.
+
+## When
+Go-live is planned for the second half of 2027. User training starts in May 2027. We will give you an exact date well ahead, and we will not switch at a month end, at a quarter end or in the week of a Board meeting.
+
+## What will be better
+- One record for each borrower, instead of one for each loan. You will no longer have to change an address in five places.
+- Payment notices are produced from the loan record, so they need less checking by hand.
+- Searches work on part of a name. You will not need to remember whether a borrower was entered with "Limited" or "Ltd".
+- Reports can be opened without asking IT to run them.
+
+## What will feel worse at first
+Some things will take longer until you are used to them. The new system asks for a reason whenever a payment date is changed, and it does not let you skip the question. Short cuts that people have learned over the years will not work. We know this is annoying. It is also the only way to see afterwards who changed what.
+
+## What we need from you
+1. Clean your data. If you own loan records, please look for duplicate contacts and out-of-date addresses now. Whatever is wrong in the old system will be wrong in the new one.
+2. Tell us about your spreadsheets. Many teams keep a private file to do something the old system cannot. We would like to see it, not to take it away, but to find out whether the new system can do the same.
+3. Name a contact. Each team should choose one person who will try things out early and help the others.
+
+## Training
+Training will be in small groups, in person in Harare and by video for the field offices. Each session lasts half a day and uses copies of real tasks. There will be a practice version that you can use as often as you like. Nothing you do there will reach a borrower.
+
+People who work in Loan Administration will have extra sessions on payments and receipts. If you will be on leave during the training period, tell us early and we will find you another group.
+
+## Questions people have asked
+Will I lose my old records? No. All active loans and their history will be moved across. Loans closed long ago will be kept in a read-only copy.
+
+Will my sign-in change? You will use the same name and password as for email.
+
+Can I still use the old system after the switch? You will be able to look things up in it for a while, but not change anything.
+
+Who do I ask? Write to the project mailbox or stop me in the corridor. I prefer the mailbox, because I forget what people tell me in corridors.
+=== 17
+## Present
+Nokuthula Dube (chair), Tapiwa Mhaka (minutes), Wezi Phiri, Paulo Cossa, Mutale Bwembya, Farai Gumbo. Ledgerwick Systems joined for the second and third items only.
+
+## Budget
+Tapiwa reported that USD 3.9 million had been spent at 31 October 2026 against a contract value of USD 6.4 million. Farai asked whether the remainder was enough to finish. Tapiwa said yes, if no more changes are asked for. Farai asked for that to be written down, and it has been.
+
+There was some discussion about who pays for the second round of testing. Ledgerwick's view is that part of it arises from changes MCDB asked for. Tapiwa does not agree for most of the items. The chair asked for a list showing each change, who requested it and when.
+
+## Testing
+User testing has left 61 open defects, nine of them critical. Ledgerwick presented the critical ones. They fall into three groups:
+- Interest is wrong when a borrower pays only part of an instalment.
+- Payment notices show the previous address after a change.
+- The nightly transfer to the general ledger sometimes stops without an error message.
+
+Mutale said that the first group is not negotiable. A loan system that cannot deal with a part payment is not a loan system. Ledgerwick accepted this and said that a correction is being tested. Mutale asked to see it working with a real case and offered to provide one with the names removed.
+
+Paulo asked for test accounts to be deleted as soon as testing ends. Agreed.
+
+## Go-live date
+The chair confirmed that go-live moves from 1 March 2027 to 2 August 2027. The earlier date left no time to correct and test again, and it would have fallen in the weeks when Finance closes the annual accounts. August avoids both the half-year close and the May and November repayment dates.
+
+Wezi asked that staff be told a date only when it is certain. Agreed: the message to users will continue to give the period and not the day.
+
+## Moving the data
+Two trial runs have been done. The second was better, but loans that were rescheduled in the past came across with the wrong repayment calendar. Mutale's team is checking these by hand. It is slow work and the team is short of people; Farai will see whether someone can be lent for the December break.
+
+## Access rights
+Wezi reported that the new system must not copy the old payment role, which joins creating and releasing in one. Ledgerwick confirmed that the two can be separated and will show this at the next meeting.
+
+## Actions
+| Action | Owner | Due |
+| List of changes with dates and requester | Tapiwa Mhaka | Next meeting |
+| Show a part payment working from start to finish | Ledgerwick | Next meeting |
+| Check rescheduled loans from the second trial run | Mutale Bwembya | End of December |
+| Show separate rights for creating and releasing | Ledgerwick | Next meeting |
+| Update the spending forecast | Tapiwa Mhaka, Farai Gumbo | End of November |
+
+## Next meeting
+14 January 2027. The chair asked for papers two days ahead and not on the morning itself.
+=== 18
+To: Tapiwa Mhaka; Paulo Cossa
+Subject: RE: Ledgerwick: contract discussions
+Time: 17:15
+Reply: 2026-12-08T14:30:00
+
+Both,
+
+On the money. The contract allows delay damages of at most USD 0.96 million, 15% of the USD 6.4 million price. We will claim the full amount and we will not get it. I would settle for a credit of USD 0.55 million and two years' free support. Do not mention either figure on any call that Ledgerwick attends. Let them make the first offer.
+
+On the security finding. PT-07 is now part of the negotiation whether we like it or not. No settlement is signed until it is fixed and Paulo has tested it again. Until then the test system comes off the external network, tonight please.
+
+Paulo, send them the technical detail through the secure channel, not by email.
+
+Nokuthula
+
+On 8 December 2026, Paulo Cossa wrote:
+> Nokuthula, Tapiwa,
+>
+> The outside testers have sent one finding that cannot wait. PT-07: the report export in the new system works without a login. Anyone who has the address can download a full list of borrowers with balances. I repeated it myself from my telephone.
+>
+> It is not yet fixed. Ledgerwick calls it "expected behaviour in test", which is not an answer.
+>
+> With go-live moved to 2 August 2027 there is time to correct it, but Baobab should not be reachable from outside until they do.
+>
+> Paulo

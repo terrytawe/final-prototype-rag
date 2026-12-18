@@ -1,0 +1,286 @@
+=== 31
+To: Chipo Nyandoro, Senior Project Officer, Water
+Copy: Mabvuto Sakala, Mwenda Project Implementation Unit
+
+## Notice
+Internal Audit will review procurement under the Mwenda Plateau Rural Water Supply Project in Zambia. The review is one of 11 audits in the 2026 audit plan. It was chosen because of the size of the contracts and not because of any complaint.
+
+Fieldwork: 3 to 21 August 2026
+Lead auditor: Gift Chirwa
+Place: the offices of the Project Implementation Unit, with visits to selected sites
+
+## Background
+MCDB lends USD 42.0 million to the Republic of Zambia for the project. The total cost is USD 50.4 million, including the government's contribution of USD 8.4 million. The project will build 240 solar water points and 3 treatment plants for 118 villages. Most of that money is spent through contracts, so the way contracts are awarded matters.
+
+## What we will look at
+The audit covers contracts awarded in 2025. For each one we will follow the process from the first advertisement to the signed contract:
+- Was the notice published widely and for long enough?
+- Were the bidding documents clear, and did all bidders receive the same answers?
+- Were bids opened in public and recorded?
+- Was the evaluation done as the bidding documents said it would be?
+- Did the right people approve the award?
+- Are the records complete, and can they be found?
+
+We will not review the engineering design or the quality of the works. Those are matters for the supervision consultant.
+
+## What we need from you
+Please have the following ready on the first morning:
+1. A list of all contracts awarded in 2025, with values and dates
+2. The full procurement file for each, on paper or in electronic form
+3. The names of the people who took part in opening and evaluating bids
+4. Letters exchanged with bidders, including any complaints
+5. A desk, a power socket and someone who knows where things are kept
+
+If a document is missing, please tell us at the start. A gap that we are told about is much easier to deal with than one we find.
+
+## How we will work
+We begin with a short meeting to explain the plan and answer questions. During fieldwork I will speak with the coordinator at the end of each week, so that nothing in the report comes as a surprise. If we see something that needs to be corrected at once, we will say so at once.
+
+We may ask to speak to staff individually. That is normal practice and is not a sign of suspicion.
+
+## After fieldwork
+We will hold a closing meeting on the last day and go through our main observations. A draft report follows. The department responds to the draft within 10 working days, saying whether it accepts each finding and what it will do. The final report includes those responses and goes to the Director of Operations.
+
+## Practical matters
+Two auditors will travel. We will arrange our own transport and accommodation. For the site visits we would be glad of a driver who knows the roads, and the project will not be charged for our time.
+
+Please write or call if the dates cause difficulty. I would like to keep them, as the dry season makes the sites easier to reach.
+=== 32
+## Conclusion
+Report AR-2026-07. Overall rating: partially satisfactory. Contracts under the Mwenda Plateau Rural Water Supply Project were advertised properly and awarded to bidders who met the requirements, but the evaluation records for the largest contract are incomplete. We make four findings: one high, two medium and one low.
+
+## Scope
+We reviewed the contracts awarded in 2025 under the USD 42.0 million loan. Fieldwork took place from 3 to 21 August 2026 at the Project Implementation Unit in Zambia. All three contracts were let by international competitive bidding.
+
+| Contract | Contractor | Value |
+| Lot 1, boreholes | Tembwe Drilling and Pumps | USD 11.6 million |
+| Lot 2, pipelines and treatment plants | Kasolo Civil Works | USD 19.8 million |
+| Lot 3, supervision | Arrowmere Water Consultants | USD 2.7 million |
+
+## Finding 1: unsigned score sheets (high)
+Three of the five evaluators for Lot 2 did not sign their score sheets. The evaluation report refers to all five as if they had. Without signatures we cannot confirm that the scores in the report are the ones the evaluators gave.
+
+The unit explained that the evaluators had left for another assignment before the sheets were printed. We accept that this may be so. It is still the evaluation of the largest contract in the project, and the record should have been completed before the award was approved.
+
+Recommendation: obtain signed confirmation from each of the three evaluators, and do not submit any future award for approval without signed sheets.
+
+Management response: accepted. Owner: Chipo Nyandoro. Due: 28 January 2027.
+
+## Finding 2: answers to bidders (medium)
+In two cases a bidder's question was answered by email to that bidder only. The answers were not important to price, but every bidder should have had them.
+
+Recommendation: publish all questions and answers to all bidders on the same day.
+
+Management response: accepted. The unit has opened a shared mailbox for questions.
+
+## Finding 3: filing (medium)
+Procurement files are kept partly on paper, partly on a shared drive and partly on the procurement officer's own computer. It took the unit most of a week to assemble the file for Lot 3.
+
+Recommendation: keep one complete electronic file for each contract, with a checklist at the front.
+
+Management response: accepted in part. The unit asks to apply this to new contracts only. We agree, provided that the Lot 2 file is completed as well.
+
+## Finding 4: publication of awards (low)
+Award notices were published late. The delay did not affect any bidder's right to complain, because the waiting period was counted from the date of publication.
+
+Recommendation: publish within the period set in the procurement rules.
+
+Management response: accepted.
+
+## What worked well
+Bids were opened in public, on time and with good minutes. The advertisements reached a wide market, and the number of bids was healthy for each contract. The coordinator, Mabvuto Sakala, gave us full access and answered difficult questions without delay.
+
+## Follow-up
+Internal Audit will check the action on Finding 1 when it falls due and the others during the normal follow-up round. A finding is closed only when we have seen evidence. A statement that the action is finished is not enough.
+
+## Note on the limits of this work
+We tested the process and not the prices. We did not assess whether the contract values represent good value, and nothing in this report should be read as saying that they do or do not.
+=== 33
+## Handling
+For Tendai Marufu and Tsitsi Matsika only. This note supplements audit report AR-2026-07. It is not part of the published report, and the project unit does not know of it.
+
+## What we found
+After the report on Mwenda procurement was issued, Gift Chirwa kept looking at one question: why did three of the five Lot 2 evaluators not sign their score sheets? Two gave the explanation we had already been given. The third was Dalitso Mbewe, an engineer lent to the evaluation panel by a district office.
+
+The company register shows that Mbewe held a 15% share in Chitemene Pipe Supplies throughout the evaluation. Chitemene sells pipe to Kasolo Civil Works, which won Lot 2 at USD 19.8 million. The share was not declared. Every evaluator signs a declaration of interests before seeing the bids, and Mbewe's says "none".
+
+This is a possible conflict of interest. Investigation case INV-2026-04 has been opened.
+
+## Why it matters
+If the share had been declared, Mbewe would not have been allowed on the panel. Kasolo's bid named Chitemene as its pipe supplier on a page that every evaluator was asked to read. Mbewe therefore had the means to know that the company would gain if Kasolo won.
+
+That does not prove that the scores were changed. Here is what we can and cannot say at present.
+
+| Question | Position |
+| Did Mbewe hold the share? | Yes, according to the company register |
+| Was it declared? | No |
+| Did Mbewe know that Kasolo would buy from Chitemene? | Likely; not proved |
+| Did Mbewe's scores decide the result? | Not yet known |
+| Did Kasolo know of the share? | Not known |
+| Were others on the panel aware? | No sign of it |
+
+## The scores
+Mbewe's unsigned sheet gives Kasolo the highest technical score of the five and gives the second-placed bidder the lowest. Without Mbewe's sheet the order of the first two bidders would be very close. I have asked for a recalculation by someone who has not seen this note. Until it is finished I would not rely on my own arithmetic.
+
+## What we have done
+1. Copied the evaluation file and the declarations, and placed the copies under lock.
+2. Taken an official extract from the company register.
+3. Opened the case and limited access to three people.
+
+We have not spoken to Mbewe, to Kasolo or to Chitemene.
+
+## What I ask of you
+Tendai: please do not discuss this with the project unit, including the coordinator. I have no reason to doubt anyone there, but the unit chose the panel. Please also let me know before any large payment under Lot 2 is approved.
+
+Tsitsi: please advise what the loan agreement allows if the award is found to be improper. I need to know whether the bank can refuse to finance the contract, and whether money already paid can be recovered. I would also like your view on when the borrower must be told.
+
+## Next steps
+The recalculation comes first. If it shows that the result would have been different, we will interview Mbewe with a member of Legal present. If it shows no difference, there is still a false declaration, and we will report that to the borrower in the ordinary way.
+
+I know that this falls at a bad moment for the project. I would rather tell you early with gaps than late with a complete file.
+=== 34
+## Purpose
+These terms of reference set out why Internal Audit is reviewing treasury controls at Mosi Corridor Development Bank, what will be covered and how the work will be done. They have been discussed with the Treasurer, Nelson Sitoe.
+
+## Why now
+Treasury manages the bank's cash, places short-term deposits, and buys and sells currency so that loans and expenses can be paid. The sums are large and the work is fast. The audit is one of 11 audits in the 2026 plan. Treasury is reviewed every three years, and this is the third year. There is no particular concern behind it.
+
+## Objective
+To find out whether the controls over treasury dealing are well designed and whether they work in practice.
+
+## Scope
+The audit covers three subjects.
+
+| Subject | Main question |
+| Dealing limits | Are limits set, watched and respected? |
+| Confirmations | Is every deal confirmed with the other bank by someone who did not make it? |
+| Bank reconciliations | Are the bank's own records compared with bank statements on time? |
+
+The period under review is January to September 2026. We will not look at the borrowing programme, the choice of investments or the performance of the portfolio. Those are decisions for management. We are interested in whether the decisions are carried out as intended.
+
+## Approach
+Fieldwork runs from 12 to 30 October 2026. I will lead it. We will:
+1. read the treasury policy and the list of approved limits
+2. sit with the team for two days and watch how a deal is made, recorded, confirmed and paid
+3. choose a sample of deals and follow each one from the first telephone call to the final entry
+4. test a sample of reconciliations
+5. check who has access to the dealing system and whether that access is still needed
+
+The sample will be chosen at random, with some larger deals added by judgement.
+
+## What we need
+- Read-only access to the dealing system for two auditors
+- The limit reports for the period
+- All bank reconciliations for the period, with evidence of review
+- Recordings of dealing calls for the days in the sample
+
+We know that Treasury is busiest in the morning, so we will hold our meetings in the afternoon.
+
+## Reporting
+We will share observations as we go. A closing meeting will be held at the end of fieldwork, followed by a draft report. Treasury and Financial Reporting will have 10 working days to respond to the draft. The final report will give an overall rating, and each finding will be rated high, medium or low. It goes to the Director of Finance and to the Board's audit members.
+
+## Roles
+Beatriz Langa, Chief Internal Auditor, approves these terms and the final report. Nelson Sitoe is the main contact in Treasury. Farai Gumbo is the contact for reconciliations.
+
+## Independence
+Neither auditor has worked in Finance. If anyone believes that a member of the audit team cannot be impartial, please tell Beatriz Langa before fieldwork starts.
+
+## A last word
+An audit takes time from people who are already busy. We will try to ask for things once and not three times. In return, please tell us about problems you already know of. We are likely to find them anyway, and a report that says "management had identified this and was correcting it" reads much better than one that does not.
+=== 35
+## Conclusion
+Report AR-2026-09. Overall rating: needs improvement. Treasury's policy is sound and its staff are competent, but two important controls did not work reliably during the period. We make five findings: two high, two medium and one low.
+
+Fieldwork took place from 12 to 30 October 2026 and covered January to September 2026.
+
+## Summary of findings
+| Finding | Rating |
+| Counterparty limits exceeded | High |
+| Bank reconciliations late | High |
+| Confirmations checked by the dealing desk | Medium |
+| Limit reports not kept | Medium |
+| Treasury manual out of date | Low |
+
+## Finding 1: counterparty limits (high)
+A counterparty limit is the most that MCDB may have placed with one bank at one time. Limits were exceeded three times between January and September 2026. Each lasted for a short time and no money was lost. In each case the limit report showed the problem on the next morning, and nobody acted on it until later in the week.
+
+The system gives no warning before a deal is made. Dealers rely on a sheet printed at the start of the day, which is out of date after the first deal.
+
+Recommendation: set the dealing system to block a deal that would exceed a limit unless the Treasurer releases it.
+
+Management response: accepted. Treasury has asked IT for an estimate.
+
+## Finding 2: bank reconciliations (high)
+Reconciliations were on average 19 days late. A reconciliation compares our records with the statement from the bank. If it is late, an error or a false payment can go unnoticed. The oldest open item in our sample had been carried from one month to the next with the note "to be checked", and no one could say who had written it.
+
+Recommendation: complete every reconciliation within five working days of month end, and have it reviewed by someone outside Treasury.
+
+Management response: accepted. Corrective action is due on 5 March 2027. Farai Gumbo will provide the reviewer.
+
+## Finding 3: confirmations (medium)
+Deals should be confirmed by someone who did not make them. On busy days the dealing desk received the confirmations and filed them itself. We found no confirmation that disagreed with the deal, but the control depends on separation and there was none.
+
+Recommendation: send confirmations to a mailbox that dealers cannot open.
+
+Management response: accepted and already done.
+
+## Finding 4: limit reports (medium)
+Daily limit reports are overwritten each morning. For part of the period we had to rebuild them from the deal records.
+
+Recommendation: keep each report for at least a year.
+
+Management response: accepted.
+
+## Finding 5: treasury manual (low)
+The manual names staff who have left and describes a system that is no longer used.
+
+Recommendation: update it once the changes above are in place, not before.
+
+Management response: accepted.
+
+## Good practice
+The cash forecast is careful and is compared with the outcome every week. Payment instructions always had two signatures. The team was open with us, and Nelson Sitoe had already raised the lack of a system block before we arrived.
+
+## Follow-up
+We will test both high findings again in the second quarter of next year. Testing means a new sample and not a conversation. If the reconciliations are still late at that point, we will recommend that the work is moved out of Treasury.
+=== 36
+## Handling
+For Rudo Chikafu and Tsitsi Matsika. This review names a member of staff and describes conduct that may lead to disciplinary action. Please do not copy it. It is separate from audit report AR-2026-09, which was issued with a rating of needs improvement and does not mention this matter.
+
+## Summary
+During the treasury controls audit, with fieldwork from 12 to 30 October 2026, we found that dealer Edson Mabika had made two forward currency trades totalling USD 4.75 million without approval. At 30 October 2026 the two trades showed an unrealised loss of USD 186,000.
+
+## What happened
+A forward trade is an agreement to exchange currencies on a later date at a rate fixed today. MCDB uses them to protect known payments. Every forward needs the Treasurer's approval before it is made, and must be linked to a payment.
+
+Neither trade was approved and neither was linked to a payment. Nyasha Moyo found them when confirmations received from a bank were compared with the deal records. The trades were in the system, but the field for approval contained Mabika's own initials.
+
+| Question | Answer |
+| Were the trades recorded? | Yes, on the day |
+| Were they approved? | No |
+| Was there a payment behind them? | None that we can find |
+| Did Mabika gain personally? | No sign of it |
+| Is there a loss? | Yes, unrealised, USD 186,000 at 30 October 2026 |
+
+## Mabika's account
+I interviewed Mabika with a member of Human Capital present. Mabika said that the Treasurer was travelling, that the rate was good, and that a payment in that currency was expected. No one else remembers such a payment. Asked why the approval field had been filled in, Mabika said that the system does not let a deal be saved if it is empty. That is true. It is also a reason to wait, and not a reason to enter one's own initials.
+
+I found Mabika cooperative and, I think, frightened. I do not believe that this was an attempt to steal. It looks like someone who thought they had spotted an opportunity, was wrong, and then hoped that the rate would come back before anybody noticed.
+
+## Who should have seen it
+Counterparty limits were exceeded three times in the same period, and one of those occasions was caused by the first of these trades. The limit report showed it. If anyone had asked why, the second trade would not have happened.
+
+## The position now
+The trades are still open. Closing them fixes the loss. Keeping them is a bet that the rate will recover, which is the same bet that brought us here. This is a decision for management, but my advice is to close them.
+
+Mabika's access to the dealing system was removed on the day of the interview.
+
+## Recommendations
+1. Close both trades and record the loss in this year's accounts.
+2. Legal and Human Capital should decide on disciplinary steps. Audit will provide the evidence and will not recommend a penalty.
+3. Review every forward trade made since January for approval by the right person. Nyasha Moyo has started.
+4. Change the approval field so that only the Treasurer can complete it.
+5. Inform the Board's audit members at their next meeting. They should hear this from management, with Audit present.
+
+## A question for you both
+The Treasurer told us that the trades came as a surprise. I have no reason to doubt that. But two open trades of this size appeared in a daily position report that goes to the Treasurer. Someone should ask whether that report is read.

@@ -1,0 +1,42 @@
+[project]
+name = "auth"
+version = "0.1.0"
+description = "Authorisation propagation layer: ERP roles -> scope tokens -> vector store filters and write decisions."
+authors = [
+    { email = "ttawemak@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "pydantic>=2.14.1",
+    "pyjwt[crypto]>=2.15.1",
+]
+
+[project.optional-dependencies]
+langchain = ["langchain-core"]
+
+[build-system]
+requires = ["uv_build>=0.12.16,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "chromadb>=1.5.9",
+    "langchain-core",
+    "pytest>=9.1.1",
+    "ruff>=0.17.2",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["auth"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:chromadb.*", "ignore::DeprecationWarning:langsmith.*"]

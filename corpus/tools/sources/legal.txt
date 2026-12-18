@@ -1,0 +1,228 @@
+=== 37
+## Purpose
+This summary explains what must happen before the loan for the Sanyati West Transmission Line Project in Zimbabwe comes into force. It is for colleagues who work with the borrower and need to know what "effective" means and why it matters.
+
+## The agreements
+Two agreements were signed on 9 July 2026, following Board approval on 24 March 2026.
+
+The loan agreement is between MCDB and Musasa Grid Company, a state-owned utility. The amount is USD 68.0 million.
+
+The guarantee agreement is between MCDB and the Republic of Zimbabwe, acting through its finance ministry. The guarantor undertakes to pay all principal and interest if the borrower does not.
+
+Signature alone does not oblige MCDB to lend. The loan becomes effective only when a list of conditions has been met. Until then no money can be drawn.
+
+## The five conditions
+| Condition | Who delivers it |
+| Legal opinion for the guarantor | The guarantor's legal officer |
+| Legal opinion for the borrower | The borrower's lawyers |
+| Manager of the project unit appointed | Musasa Grid Company |
+| Project account opened | Musasa Grid Company |
+| Revenue escrow agreement signed | Musasa Grid Company and its bank |
+
+Legal opinions. Each opinion confirms that the party had the power to sign, that the right person signed, and that the obligations are valid and can be enforced. An opinion that contains conditions of its own usually has to go back.
+
+Project unit. The Sanyati West Project Unit will run the project. Rutendo Masvaure has been named as its manager. The condition is met when we receive the signed appointment letter.
+
+Project account. This is a separate account in US dollars, used only for the project.
+
+Revenue escrow. Part of the utility's income will pass through an account held by a bank, which sets money aside for each loan payment before releasing the rest. It is the least familiar of the five to most people, and it needs three parties to agree on the wording.
+
+## The deadline
+All five conditions must be met by 29 January 2027. If they are not, the loan does not disappear, but MCDB has the right to end the agreement. The deadline can be moved by agreement in writing. That needs a request from the borrower, with reasons, sent before the date passes.
+
+## How effectiveness is declared
+The borrower sends the documents to Legal as they are ready, not all at the end. We check each one and reply. When the list is complete, Legal confirms in writing that all conditions are met, and the loan is effective from the date in that letter. A telephone call or a message from the project team is not enough, however well meant.
+
+## What effectiveness does not mean
+It does not mean that money is paid on the same day. The first disbursement has its own requirements, which are explained separately by Loan Administration.
+
+It also does not mean that the other promises in the agreements begin only then. The borrower has agreed to follow MCDB's procurement rules, and that applies to any contract it wants the loan to pay for, including one prepared before the loan is effective.
+
+## Who to ask
+Please send questions about the agreements to me. If the borrower asks you whether a document is acceptable, do not give an informal view. Ask for it in writing and pass it to us. We try to reply within a week.
+=== 38
+To: Mulenga Kapasa
+Cc: Mutale Bwembya
+Subject: RE: Sanyati West: where we are on effectiveness
+Time: 14:25
+Reply: 2026-11-24T09:10:00
+
+Mulenga,
+
+Three conditions are met. Two of the five are still open: the guarantor's legal opinion and the revenue escrow agreement.
+
+The opinion has been drafted and is waiting for signature. I have asked for it every week. The escrow agreement is harder. The utility's bank wants a fee that the utility does not want to pay, and neither has moved since October.
+
+I now expect effectiveness on 26 February 2027. The deadline is 29 January 2027, so we need an extension. Musasa Grid Company must ask for it in writing, with reasons. Could you get that letter from them before the holidays? I will prepare the reply.
+
+On your second question: yes, the tender can go ahead. Bids for the design-and-build contract are due on 12 March 2027 and the contract should not be signed before the loan is effective. If February slips, tell bidders early.
+
+Osvaldo
+
+On 24 November 2026, Mulenga Kapasa wrote:
+> Osvaldo,
+>
+> The utility tells me that Sanyati West is "basically effective". I suspect that the word basically is doing a lot of work. What is missing? And can they continue with the tender in the meantime?
+>
+> Mulenga
+=== 39
+## Question
+Does the guarantee for the Sanyati West loan give MCDB the protection that the Board was told it would have? This opinion is for the Director of Operations and the Director of Finance. It is confidential legal advice and should not be shared with the borrower, the guarantor or their lawyers.
+
+## Short answer
+Mostly, but not completely. The guarantee itself is valid and covers all principal and interest. There is a gap in what we could seize if neither the borrower nor the guarantor paid. I recommend that we close the gap, and I describe an alternative if we cannot.
+
+## Background
+MCDB agreed to lend USD 68.0 million to Musasa Grid Company. The Republic of Zimbabwe, as guarantor, undertook to pay if the utility does not. Both agreements were signed on 9 July 2026. Two conditions for effectiveness are still open, one of which is the guarantor's legal opinion. It was while reviewing the draft of that opinion that I saw the problem.
+
+## The gap
+A state and its property are normally protected from court action. For that reason a guarantee contains a waiver of immunity, in which the guarantor agrees that this protection will not be used against the lender.
+
+Our clause covers the guarantor's commercial assets. It says nothing about the utility's customer receivables, the money that electricity customers owe. The utility is a separate company but is owned by the state, and a court could decide that its receivables are protected too. The loan agreement assumes that they are not. The waiver of immunity does not say so.
+
+In a normal year this makes no difference. In a dispute it would make a great deal, because the receivables are the only asset of real value that can be turned into cash quickly.
+
+## How it happened
+An earlier draft named the receivables. The words were removed in the last round of negotiation, in a set of changes described as "minor". We accepted the set without going back to the full text. That was our error, and I include myself in it.
+
+## How serious is it
+| Question | View |
+| Is the guarantee valid? | Yes |
+| Can MCDB claim on it if the utility does not pay? | Yes |
+| Can MCDB reach the receivables? | Doubtful |
+| Is the revenue escrow affected? | Not while the escrow bank cooperates |
+
+The revenue escrow agreement, once signed, would reduce the risk in practice. It does not remove it. An escrow works by consent, and the case we are worried about is the one in which consent has gone.
+
+## Options
+Amend the guarantee. This is the clean solution. It needs the guarantor's agreement and probably a new round of internal approvals on its side. It would delay effectiveness.
+
+Accept a debt service reserve. The utility places USD 5.1 million with MCDB, which we may use if a payment is missed. That covers roughly the first year of interest. It does not close the gap, but it gives us time, and time is most of what a lender needs.
+
+Do nothing. I cannot recommend this, though I recognise that others may think the risk is remote.
+
+## Recommended position
+Ask for the amendment first, and ask for it as a correction of an oversight, which is true. If the guarantor refuses or delays, accept the reserve of USD 5.1 million. We should not mention the reserve until the amendment has been refused. Once it is on the table, nobody will take the trouble to amend anything.
+
+I also advise against declaring the loan effective before one of the two is agreed. After that point we have very little with which to persuade anyone.
+
+## Limits of this opinion
+I have assumed that the signed copies we hold are complete. I have not taken advice from a lawyer in Harare on how a court there would treat the receivables. I recommend that we do so before we write to the guarantor.
+=== 40
+## Purpose
+A covenant is a promise in a loan agreement that the borrower must keep for as long as the loan lasts. This guide explains the covenants in our credit line to Lukanda Commercial Bank plc in Zambia. It is for staff who receive the borrower's reports and for anyone new to the file.
+
+## The loan
+MCDB lent USD 25.0 million to Lukanda so that it could lend to small and medium enterprises. The Board approved the loan on 16 March 2022, the agreement was signed on 18 May 2022, and the last part was paid out on 30 November 2023. There is no sovereign guarantee. Our protection comes from the strength of the bank itself, from its promises and from the security.
+
+## Financial covenants
+| Covenant | Limit | Why it matters |
+| Capital adequacy | At least 12% | Shows whether the bank can absorb losses |
+| Non-performing loans | At most 8% | Shows whether its customers are paying |
+
+Both are tested at the end of each quarter. Capital adequacy compares the bank's capital with its loans, adjusted for risk. A non-performing loan is one on which payment is more than 90 days late.
+
+The limits are set in the agreement. They are not the same as the limits set by the central bank, which the borrower must also respect.
+
+## Security
+Lukanda has assigned to MCDB a group of its enterprise loans. They must be worth at least 120% of the balance we are owed. If one of those loans is repaid or goes bad, Lukanda must replace it with another. It sends us an updated list with each report.
+
+## Reporting
+Lukanda sends a covenant report within 45 days of each quarter end. The report must include:
+- the two ratios, with the figures used to calculate them
+- the updated list of assigned loans
+- a statement signed by a director that no covenant has been broken, or an explanation if one has
+
+Please record the date on which the report arrives. A late report is a breach of a promise too, even if the figures in it are good.
+
+## Other promises
+Lukanda has also agreed to:
+- keep its banking licence in force
+- use our money only for enterprise lending
+- tell us about any change in its main shareholders
+- follow MCDB's list of activities that may not be financed
+- allow us to visit and to look at files of the loans we have paid for
+
+## What to do with a report
+1. Check that it is complete and signed.
+2. Calculate both ratios again from the figures given. Do not copy the result from the first page.
+3. Compare them with the limits above.
+4. Save the report and your calculation together.
+5. If anything is missing, unclear or outside the limits, tell Legal on the same day.
+
+Do not discuss the result with the borrower until Legal has replied. A friendly message saying "this looks fine" can be used later as evidence that the bank agreed.
+
+## Common questions
+Is one bad quarter the end of the loan? No. The agreement gives a period to put things right. What matters is that we notice and write in time.
+
+Can the limits be changed? Only by an amendment signed by both sides.
+
+Does the parallel lender have the same limits? Each lender has its own agreement. Please do not assume that they match.
+=== 41
+## Conclusion
+Lukanda Commercial Bank plc, Zambia, was in breach of both financial covenants at 30 September 2026. It has asked for a waiver. MCDB has not granted one, and nothing in our letters should suggest that it has.
+
+## Test results
+| Covenant | Limit | 30 September 2026 | Result |
+| Capital adequacy | At least 12% | 11.3% | Breach |
+| Non-performing loans | At most 8% | 10.6% | Breach |
+
+I calculated both ratios again from the figures in the borrower's report. Capital adequacy agrees. For non-performing loans the first page of the report gave a lower number, because it left out loans that had been rescheduled. The agreement says that they must be counted. With them the ratio is 10.6%.
+
+## The loan
+MCDB lent USD 25.0 million. On 20 November 2026 a payment of USD 2.5 million of principal was due and only USD 1.0 million was received. Arrears are therefore USD 1.5 million and the balance is USD 14.0 million. That is a separate breach, later than the period of this review, but it cannot be ignored when we consider the waiver.
+
+## Security
+The assigned enterprise loans must be worth at least 120% of the balance. On the list that came with the report they are. However, the list has not been adjusted for the rescheduled loans mentioned above. Some of them may be among the loans assigned to us, and I have asked for a new list with the rescheduled loans marked.
+
+## The other lender
+Fennholt Development Finance has a parallel loan that ranks equally with ours. Its covenants are similar but not identical. The two lenders have agreed to tell each other about a breach. I have informed Fennholt's counsel that we are reviewing the third quarter and asked whether they are doing the same. I have had no reply.
+
+## The borrower's explanation
+Chilufya Musonda, the finance director, gives two reasons. Several customers in the same line of trade stopped paying at about the same time. And the bank wrote off losses in the third quarter that it had planned to spread over the year.
+
+The first reason is plausible. The second is a reason why the figures got worse, not a reason why the limits should not apply.
+
+## Rights and deadlines
+We sent a notice of breach. The borrower has a cure period to correct the position, which ends on 5 February 2027. If it has not done so by then, and no waiver has been agreed, MCDB may stop any further lending, call for more security or demand repayment of the whole balance.
+
+Having a right does not mean that we should use it at once. But we must not lose it. Every letter until then should repeat that our rights are reserved.
+
+## Actions
+| Action | Owner | Due |
+| Corrected list of assigned loans | Lukanda | Mid-December 2026 |
+| Reply to the waiver request | Legal, with Finance | Before the cure period ends |
+| Contact with Fennholt's counsel | Natasha Zulu | In progress |
+| All letters to the borrower cleared by Legal | Everyone | Until further notice |
+
+## Comment
+The report arrived on time and was signed, and the breach was not hidden: it was on the third page. I mention this because it matters how a borrower behaves when things go wrong. But the wrong ratio on the first page should not happen again, and I have said so in writing.
+=== 42
+To: Natasha Zulu
+Cc: Rudo Chikafu
+Subject: RE: Lukanda: our position on the waiver
+Time: 18:20
+Reply: 2026-12-07T12:35:00
+
+Natasha,
+
+This changes the conversation. They asked us to waive two breaches and did not mention a third problem.
+
+Our position, for the three of us only:
+
+- We would waive both breaches until 30 June 2027.
+- In return the margin rises by 1.00% and the shareholders put in new capital of USD 4.0 million.
+- All lending to directors and related companies stops, and they give us the full list.
+
+The order matters. First the list, then the capital, then the waiver. If they will not produce the list, we let the cure period run out on 5 February 2027 and decide what to do with a borrower now rated CCC+.
+
+Do not tell them yet what we know. Ask an open question about related lending and see what they say. The answer will tell us whom we are dealing with.
+
+Tsitsi
+
+On 7 December 2026, Natasha Zulu wrote:
+> Tsitsi,
+>
+> I have been through the working papers behind Lukanda's third-quarter report. We knew about capital at 11.3% and bad loans at 10.6%. We did not know this: lending to the bank's own directors and related companies is 27.4% of its core capital. It is in a schedule that I think was sent by mistake. It was never reported to us.
+>
+> Natasha
